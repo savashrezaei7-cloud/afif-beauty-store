@@ -1,306 +1,410 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fff7f8"><meta name="description" content="عفیف؛ تجربه‌ای لوکس از زیبایی و مراقبت پوست">
-<title>عفیف | زیبایی، با امضای تو</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="preconnect" href="https://unpkg.com">
-<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.32/dist/lenis.css">
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie.min.js"></script>
-<script defer src="https://unpkg.com/lenis@1.3.32/dist/lenis.min.js"></script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js"}}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09070a">
+  <meta name="description" content="عفیف؛ تجربه‌ای لوکس از دنیای آرایش، زیبایی و مراقبت پوست.">
+  <title>عفیف | زیبایی، با امضای تو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=2200&q=88" fetchpriority="high">
 <style>
-:root{--ink:#34242b;--muted:#88777d;--rose:#f4dce4;--rose2:#f9edf1;--pink:#d98ca5;--gold:#bd9560;--gold2:#e8c99a;--cream:#fffaf7;--line:#eadde0;--serif:"DM Serif Display",Georgia,serif;--sans:"Vazirmatn",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E")}
-a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}.wrap{width:min(1240px,calc(100% - 64px));margin:auto}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:2px}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}.serif{font-family:var(--serif);font-weight:400}.gold{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;border:1px solid var(--ink);padding:14px 25px;background:var(--ink);color:#fff;border-radius:2px;font-size:12px;transition:.35s}.btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-3px);box-shadow:0 12px 30px #bd956033}.btn.light{background:transparent;color:var(--ink);border-color:#b9a8aa}.btn.light:hover{color:white;border-color:var(--gold)}.arrow{font-size:18px;line-height:0}
-.announcement{height:34px;background:#3a2930;color:#f8e9ed;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:1.2px}.announcement span{color:var(--gold2);margin:0 8px}
-header{height:86px;background:#fffaf7eF;backdrop-filter:blur(16px);position:sticky;top:0;z-index:30;border-bottom:1px solid #eadde080}.nav{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.navlinks{display:flex;align-items:center;gap:28px;font-size:12px;color:#62545a}.navlinks a{position:relative;padding:8px 0}.navlinks a:after{content:"";position:absolute;bottom:0;right:0;width:0;height:1px;background:var(--gold);transition:.3s}.navlinks a:hover:after{width:100%}.brand{text-align:center;line-height:1}.brand strong{font-family:var(--serif);font-size:36px;font-weight:400;letter-spacing:3px;color:#9e7447}.brand small{display:block;font-size:8px;letter-spacing:4px;color:#8f7a7f;margin-top:8px}.navtools{display:flex;justify-content:flex-end;align-items:center;gap:19px}.iconbtn{border:0;background:none;color:#55464c;font-size:19px;position:relative;padding:5px}.cart-count{position:absolute;top:-2px;left:-5px;background:var(--gold);color:white;border-radius:50%;width:15px;height:15px;font-size:9px;display:grid;place-items:center}.menu-toggle{display:none}
-.hero{min-height:660px;position:relative;overflow:hidden;background:linear-gradient(110deg,#f8e9ed 0%,#f8e9ed 45%,#f4dfe4 100%);display:flex;align-items:center}.hero:before{content:"";position:absolute;width:570px;height:570px;border:1px solid #c9a47755;border-radius:50%;left:-100px;top:45px}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #c9a47755;border-radius:50%;left:-35px;top:110px}.hero-grid{display:grid;grid-template-columns: .9fr 1.1fr;align-items:center;min-height:660px;position:relative;z-index:2}.hero-copy{padding:50px 0 50px 30px;position:relative;z-index:3}.hero-kicker{font-size:11px;letter-spacing:2px;color:#9b7856;margin-bottom:25px}.hero h1{font-size:clamp(48px,6.2vw,86px);font-weight:300;line-height:1.28;margin:0 0 18px;letter-spacing:-3px}.hero h1 em{font-family:var(--serif);font-style:italic;color:#b4865e;font-size:1.1em}.hero-copy p{font-size:14px;line-height:2.3;color:#78666d;max-width:410px;margin:0 0 32px}.hero-actions{display:flex;align-items:center;gap:24px}.text-link{font-size:12px;border-bottom:1px solid var(--gold);padding:8px 0;color:#715d61}.hero-visual{height:610px;position:relative;display:flex;align-items:center;justify-content:center}.hero-photo{position:absolute;width:min(78%,510px);height:570px;object-fit:cover;object-position:center 30%;border-radius:48% 48% 3px 3px;box-shadow:0 30px 70px #784b5b25;z-index:1}.hero-orbit{position:absolute;width:570px;height:570px;border:1px solid #bd956077;border-radius:50%;z-index:0;animation:rotate 40s linear infinite}.hero-orbit:before,.hero-orbit:after{content:"✦";position:absolute;color:var(--gold);font-size:19px}.hero-orbit:before{top:45px;left:90px}.hero-orbit:after{bottom:55px;right:55px}.floating-card{position:absolute;z-index:4;background:#fffaf0eF;padding:16px 19px;box-shadow:0 15px 40px #51333b1a;backdrop-filter:blur(10px)}.floating-card.one{right:1%;bottom:105px}.floating-card.two{left:0;top:110px}.floating-card b{display:block;font-size:12px;font-weight:600}.floating-card small{font-size:9px;color:#927f7f}.spark{position:absolute;color:#c49a68;z-index:3;font-size:23px;animation:float 4s ease-in-out infinite}.spark.s1{right:8%;top:80px}.spark.s2{left:12%;bottom:100px;animation-delay:1s}
-@keyframes rotate{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-15px) rotate(12deg)}}
-.marquee{overflow:hidden;background:#3b2b31;color:#f5e6e9;padding:16px 0;white-space:nowrap}.marquee-track{display:flex;width:max-content;animation:marquee 35s linear infinite;gap:34px}.marquee span{font-family:var(--serif);font-size:17px;letter-spacing:2px}.marquee i{color:var(--gold2);font-style:normal}@keyframes marquee{to{transform:translateX(50%)}}
-.section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}.section-head h2{font-size:clamp(32px,4vw,48px);font-weight:400;margin:13px 0 0;line-height:1.4}.section-head p{font-size:12px;line-height:2;color:var(--muted);max-width:300px;margin:0}
-.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.category{position:relative;min-height:360px;overflow:hidden;background:#f1e2e4}.category img{width:100%;height:360px;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}.category:hover img{transform:scale(1.07)}.category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#25191bbd)}.cat-label{position:absolute;z-index:2;bottom:24px;right:24px;color:white}.cat-label small{display:block;color:#f3d9d4;font-size:10px;margin-bottom:7px}.cat-label b{font-size:23px;font-weight:400}.cat-label span{display:block;font-size:10px;margin-top:8px;color:#f6e5e6}
-.featured{background:#f8eff1}.filter-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:28px}.filter{border:1px solid #ddcbd0;background:transparent;padding:9px 20px;font-size:11px;color:#77646a;transition:.25s}.filter.active,.filter:hover{background:#3a2930;color:#fff;border-color:#3a2930}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:#fff;position:relative;padding-bottom:19px;transition:.35s}.product:hover{transform:translateY(-7px);box-shadow:0 20px 50px #5b35420e}.product-media{height:290px;position:relative;overflow:hidden;background:#f2e7e8}.product-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.product:hover .product-media img{transform:scale(1.06)}.tag{position:absolute;top:14px;right:14px;background:#fffaf0;padding:6px 10px;font-size:9px;color:#9b754e}.quick{position:absolute;bottom:12px;left:12px;right:12px;border:0;background:#fffdf9eF;padding:11px;font-size:10px;opacity:0;transform:translateY(10px);transition:.3s}.product:hover .quick{opacity:1;transform:translateY(0)}.product-info{padding:16px 17px 0}.product-info small{color:#b18a62;font-size:9px}.product-info h3{font-size:13px;font-weight:500;margin:7px 0 12px}.price{display:flex;align-items:center;justify-content:space-between;font-size:12px}.price b{font-weight:600}.price del{color:#a99a9d;font-size:10px;margin-right:6px}.heart{border:0;background:none;color:#a78c91;font-size:18px}
-.story{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:#3a2930;color:#fff;overflow:hidden}.story-image{position:relative;min-height:590px}.story-image img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 35%;opacity:.83}.story-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#3a293055)}.story-copy{padding:90px clamp(35px,7vw,110px);display:flex;flex-direction:column;justify-content:center}.story-copy .eyebrow{color:var(--gold2)}.story-copy h2{font-size:clamp(36px,4.2vw,57px);font-weight:300;line-height:1.5;margin:20px 0}.story-copy p{color:#d7c6ca;font-size:13px;line-height:2.5;margin:0 0 27px}.story-copy .btn{align-self:flex-start;border-color:var(--gold2);background:transparent}.story-copy .btn:hover{background:var(--gold);color:#fff}
-.tryon{background:#f5e5e9;position:relative;overflow:hidden}.tryon:before{content:"";position:absolute;width:500px;height:500px;border:1px solid #c6a17466;border-radius:50%;left:-210px;top:50px}.try-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.try-copy h2{font-size:clamp(37px,4.5vw,58px);font-weight:300;line-height:1.5;margin:16px 0}.try-copy p{font-size:13px;line-height:2.4;color:#806e74;max-width:450px}.try-controls{display:flex;gap:9px;margin:28px 0 20px;flex-wrap:wrap}.shade{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #c9a8ac;cursor:pointer;transition:.2s}.shade.selected{box-shadow:0 0 0 2px var(--gold);transform:scale(1.13)}.try-stage{height:520px;position:relative;display:flex;align-items:center;justify-content:center}.try-frame{width:min(82%,390px);height:490px;overflow:hidden;border-radius:48% 48% 5px 5px;position:relative;box-shadow:0 30px 70px #68465325;background:#e6c8c8}.try-frame img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(.85)}.makeup-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at 52% 43%,var(--makeup,#bd657b) 0%,transparent 23%);mix-blend-mode:multiply;opacity:.34;transition:background .5s,opacity .5s;pointer-events:none}.try-note{position:absolute;bottom:12px;left:12px;background:#fffaf0e8;padding:12px 17px;font-size:10px;color:#725d65}
-.benefits{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:35px 0}.benefit{text-align:center;border-left:1px solid var(--line);padding:5px 15px}.benefit:last-child{border:0}.benefit .symbol{font-size:23px;color:var(--gold);margin-bottom:10px}.benefit b{display:block;font-size:12px;font-weight:600}.benefit small{display:block;font-size:10px;color:var(--muted);margin-top:7px}
-.editorial{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.editorial-card{height:430px;position:relative;overflow:hidden;background:#eee}.editorial-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.editorial-card:hover img{transform:scale(1.05)}.editorial-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#24191a99)}.editorial-text{position:absolute;z-index:2;bottom:28px;right:30px;color:white}.editorial-text small{color:#f3d7c5;font-size:10px}.editorial-text h3{font-size:28px;font-weight:400;margin:8px 0}
-.newsletter{background:#ead3da;padding:70px 20px;text-align:center}.newsletter h2{font-size:37px;font-weight:300;margin:10px 0}.newsletter p{font-size:12px;color:#806d73}.subscribe{display:flex;max-width:440px;margin:25px auto 0;border-bottom:1px solid #9c7d84}.subscribe input{flex:1;min-width:0;border:0;background:transparent;padding:14px 5px;font:inherit;font-size:12px;outline:0}.subscribe button{border:0;background:none;color:#6b4c55;font-size:12px;padding:0 10px}
-footer{background:#302329;color:#eee0e4;padding:65px 0 25px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px}.footer-brand{font-family:var(--serif);font-size:42px;color:var(--gold2)}footer p{font-size:11px;line-height:2.3;color:#bbaab0;max-width:270px}footer h4{font-size:12px;font-weight:500;margin:8px 0 20px;color:#e8c99a}footer a{display:block;font-size:11px;color:#c8b8bd;margin:13px 0}.copyright{border-top:1px solid #ffffff20;padding-top:20px;display:flex;justify-content:space-between;color:#9f8c93;font-size:9px}
-.reveal{opacity:1;transform:none}#three-bg{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.7;width:100%;height:100%;display:block}.mobile-menu{display:none}
-#scrollProgress{position:fixed;top:0;right:0;width:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--pink));z-index:100;box-shadow:0 1px 10px #bd956055;transform-origin:right;pointer-events:none}
-header.is-scrolled{background:#fffaf7f7;box-shadow:0 12px 35px #49313a12}
-.hero-photo,.hero-orbit,.floating-card{will-change:transform}
-.product,.category,.editorial-card{backface-visibility:hidden}
-.cart-count.pop{animation:cartPop .48s cubic-bezier(.2,.8,.2,1)}
-.heart.is-liked{color:#bd6d83;animation:heartPop .38s cubic-bezier(.2,.8,.2,1)}
-.lottie-spark{width:32px;height:32px;display:grid;place-items:center;font-size:23px}
-.lottie-spark svg{width:100%;height:100%;overflow:visible}
-html.afif-smooth-scroll{scroll-behavior:auto!important}
-.spline-experience{background:#33242b;color:#fff;padding:94px 0;position:relative;overflow:hidden}
-.spline-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:center}
-.spline-copy h2{font-size:clamp(34px,4.2vw,55px);font-weight:300;line-height:1.5;margin:18px 0}
-.spline-copy p{font-size:13px;line-height:2.4;color:#d4c3c9;max-width:430px}
-.spline-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;color:var(--gold2);font:10px var(--serif);letter-spacing:1.7px}
-.spline-stage{height:470px;min-height:340px;position:relative;overflow:hidden;border:1px solid #bd956055;background:radial-gradient(ellipse at 50% 45%,#76515c 0%,#3b2932 48%,#261b22 100%);box-shadow:0 25px 70px #120d122e}
-.spline-placeholder{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;color:#e8c99a;font-family:var(--serif);font-size:clamp(70px,12vw,150px);letter-spacing:10px;opacity:.34}
-.spline-placeholder i{position:absolute;top:17%;right:19%;font:normal 28px var(--sans);color:var(--gold2)}
-spline-viewer{position:absolute;inset:0;display:block;width:100%;height:100%;z-index:2}
-.spline-caption{position:absolute;z-index:3;bottom:15px;left:18px;color:#f5e8e9;font-size:9px;letter-spacing:1.5px;pointer-events:none;text-shadow:0 2px 8px #000}
-@media(max-width:900px){.spline-layout{grid-template-columns:1fr;gap:26px}.spline-copy p{max-width:650px}.spline-stage{height:420px}}
-@media(max-width:640px){.spline-experience{padding:70px 0}.spline-stage{height:340px;min-height:300px}.spline-meta{gap:12px;font-size:9px}}
-@keyframes cartPop{0%{transform:scale(1)}45%{transform:scale(1.55)}100%{transform:scale(1)}}
-@keyframes heartPop{0%{transform:scale(1)}45%{transform:scale(1.35)}100%{transform:scale(1)}}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.btn,.filter,.shade,.iconbtn{ -webkit-tap-highlight-color:transparent }
-@media(hover:hover) and (pointer:fine){.category img,.product-media img,.editorial-card img{will-change:transform}.product:hover .product-media{box-shadow:inset 0 0 0 1px #bd956044}.floating-card{transition:box-shadow .3s}.floating-card:hover{box-shadow:0 20px 50px #51333b27}}
-@media(max-width:900px){.wrap{width:min(100% - 38px,700px)}.navlinks{gap:14px}.hero-grid{grid-template-columns:1fr 1fr}.hero-visual{height:540px}.hero-photo{height:490px}.hero-orbit{width:470px;height:470px}.category-grid,.products{grid-template-columns:repeat(2,1fr)}.category,.category img{height:330px;min-height:330px}.product-media{height:330px}.try-grid{gap:25px}.footer-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.wrap{width:calc(100% - 34px)}.announcement{font-size:9px}.nav{grid-template-columns:1fr auto 1fr;height:72px}.brand strong{font-size:29px}.brand small{font-size:7px}.navlinks{display:none}.menu-toggle{display:block}.navtools{gap:8px}.hero{min-height:unset}.hero-grid{display:flex;flex-direction:column-reverse;min-height:unset}.hero-visual{width:100%;height:430px;margin-top:15px}.hero-photo{width:72%;height:410px}.hero-orbit{width:390px;height:390px}.hero-copy{padding:5px 0 55px;text-align:center}.hero-kicker{margin-bottom:12px}.hero h1{font-size:54px}.hero-copy p{margin:0 auto 23px;font-size:12px}.hero-actions{justify-content:center}.floating-card.one{right:0;bottom:35px}.floating-card.two{left:0;top:40px}.section{padding:75px 0}.section-head{display:block;margin-bottom:28px}.section-head p{margin-top:12px}.category-grid{gap:10px}.category,.category img{height:260px;min-height:260px}.cat-label{right:13px;bottom:15px}.cat-label b{font-size:18px}.products{gap:10px}.product-media{height:225px}.product-info{padding:12px 10px 0}.product-info h3{font-size:11px}.quick{opacity:1;transform:none;padding:8px}.story{grid-template-columns:1fr}.story-image{min-height:360px}.story-copy{padding:55px 28px}.try-grid{grid-template-columns:1fr;gap:5px}.try-stage{grid-row:1;height:440px}.try-frame{height:420px;width:75%}.try-copy{text-align:center}.try-copy p{margin-inline:auto}.try-controls{justify-content:center}.benefits{grid-template-columns:1fr 1fr;gap:25px 0}.benefit:nth-child(2){border:0}.editorial{grid-template-columns:1fr}.editorial-card{height:330px}.newsletter{padding:55px 18px}.newsletter h2{font-size:30px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-grid>div:first-child{grid-column:1/-1}.copyright{gap:10px;flex-direction:column}.mobile-menu{position:fixed;inset:0 0 0 auto;width:min(82%,340px);background:#fffaf7;z-index:60;padding:30px;box-shadow:-20px 0 60px #32212a22;transform:translateX(110%);transition:.4s;display:flex;flex-direction:column;gap:23px}.mobile-menu.open{transform:translateX(0)}.mobile-menu button{align-self:flex-start;border:0;background:none;font-size:24px}.mobile-menu a{font-size:15px;border-bottom:1px solid var(--line);padding-bottom:12px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:root{--ink:#f7edf0;--muted:#bcaeb4;--gold:#c7a36a;--gold2:#e8c99a;--rose:#c98c9e;--wine:#25151f;--night:#09070a;--panel:#151016;--line:#ffffff1a;--serif:"Noto Nastaliq Urdu",serif;--sans:"Vazirmatn",sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html{scroll-behavior:auto;scroll-padding-top:100px}body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.10;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}img{display:block;max-width:100%}::selection{background:var(--gold);color:#140e12}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.scroll-progress{position:fixed;z-index:120;top:0;right:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold2),var(--rose),#fff1c7);box-shadow:0 0 18px #d4ae6a99;transform-origin:right;pointer-events:none}.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;border-radius:50%;z-index:119;opacity:0;transform:translate(-50%,-50%)}.cursor-dot{width:5px;height:5px;background:var(--gold2)}.cursor-ring{width:28px;height:28px;border:1px solid #e8c99a99;transition:width .25s,height .25s,background .25s}.cursor-ring.is-hover{width:52px;height:52px;background:#c7a36a12}
+.site-header{position:fixed;top:0;right:0;left:0;z-index:80;height:92px;padding:0 clamp(20px,5vw,84px);border-bottom:1px solid #ffffff0f;background:linear-gradient(180deg,#0b080bdc,#0b080b66);backdrop-filter:blur(16px);transition:height .45s var(--ease),background .45s,box-shadow .45s}.site-header.scrolled{height:76px;background:#100b10ed;box-shadow:0 12px 40px #0005}.header-inner{height:100%;max-width:1500px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:25px}.brand{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;align-items:center;justify-content:start;column-gap:9px;width:max-content}.brand-crown{grid-row:1/3;color:var(--gold2);font-size:24px;line-height:1}.brand-name{font-family:var(--serif);font-size:31px;color:#f7e9e9;line-height:1.2}.brand-caption{font-size:8px;letter-spacing:3px;color:var(--gold);direction:ltr}.main-nav{display:flex;align-items:center;gap:clamp(18px,3vw,44px)}.nav-link{position:relative;font-size:12px;color:#e4d8dc;padding:10px 0;transition:color .3s}.nav-link:after{content:"";position:absolute;bottom:2px;right:0;width:0;height:1px;background:var(--gold2);transition:width .35s var(--ease)}.nav-link:hover,.nav-link.active{color:var(--gold2)}.nav-link:hover:after,.nav-link.active:after{width:100%}.header-actions{display:flex;justify-content:flex-end;align-items:center;gap:17px}.header-search{display:flex;align-items:center;gap:9px;border-bottom:1px solid #ffffff35;padding:9px 0;width:190px}.header-search svg,.icon-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.4}.header-search svg{color:#c8b7b9}.header-search input{border:0;outline:0;background:none;color:white;width:100%;font-size:11px}.header-search input::placeholder{color:#a99aa0}.icon-button,.menu-toggle{border:0;background:none;color:#f0e2e4;padding:8px;position:relative}.icon-button:hover{color:var(--gold2)}.cart-count{position:absolute;top:-2px;left:-3px;background:var(--gold);color:#170f12;border-radius:50%;min-width:17px;height:17px;padding:0 3px;display:grid;place-items:center;font-size:9px;font-weight:800}.menu-toggle{display:none}.mobile-nav{display:none}
+.visual-story{height:100svh;min-height:720px;position:relative;background:#0a080b}.visual-stage{height:100%;min-height:inherit;position:relative;overflow:hidden;isolation:isolate;background:#110d11}.visual-photo{position:absolute;inset:-4%;z-index:-3;background-image:linear-gradient(90deg,#09070a08 0%,#09070a70 43%,#09070adf 100%),linear-gradient(0deg,#09070a 0%,transparent 33%,#09070a35 100%),url("assets/vanity-chaos.webp"),url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=2400&q=90");background-size:cover;background-position:center 42%;transform:scale(1.04);will-change:transform}.visual-vignette{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 75% 48%,transparent 5%,#09070a22 48%,#09070ad9 100%);pointer-events:none}.visual-glow{position:absolute;z-index:-1;width:55vw;height:55vw;right:18%;top:0;border-radius:50%;background:radial-gradient(circle,#c18b6e20,transparent 65%);filter:blur(18px);pointer-events:none}.visual-stage:after{content:"";position:absolute;inset:0;border:1px solid #d5b17b1a;margin:22px;pointer-events:none;z-index:4}.scene-copy{position:absolute;z-index:6;max-width:650px;right:clamp(32px,11vw,190px);color:#fff}.scene-copy-top{top:22%;opacity:1}.scene-kicker,.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:10px;letter-spacing:2.5px;direction:ltr;justify-content:flex-end}.scene-kicker i,.eyebrow i{width:34px;height:1px;background:var(--gold)}.scene-kicker b{font-size:16px;font-weight:400}.scene-crown{font-size:38px;color:var(--gold2);margin:28px 0 8px;filter:drop-shadow(0 0 18px #c7a36a88)}.hero-lottie{display:inline-grid;width:34px;height:34px;place-items:center;color:var(--gold2);vertical-align:middle}.hero-lottie svg{width:100%;height:100%;overflow:visible}.scene-copy h1{margin:0 0 17px;line-height:1.65;font-weight:400}.hero-script{display:block;font-family:var(--serif);font-size:clamp(48px,6.6vw,92px);color:#e9c99c}.hero-title-main{display:block;font-size:clamp(42px,5.1vw,76px);font-weight:300;letter-spacing:-2px}.scene-copy p{font-size:13px;line-height:2.5;color:#e4d6d9;max-width:490px;margin:0 0 27px}.scene-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.scene-button{display:inline-flex;align-items:center;gap:20px;padding:15px 25px;background:linear-gradient(110deg,#d9ba84,#a77e4c);color:#1c1215;font-size:11px;font-weight:800;box-shadow:0 12px 40px #c7a36a24;transition:transform .35s,box-shadow .35s,filter .35s}.scene-button:hover{transform:translateY(-4px);box-shadow:0 18px 48px #c7a36a44;filter:brightness(1.08)}.scene-button span{font-size:18px}.scene-text-link{font-size:11px;color:#f0e1e4;border-bottom:1px solid #c8a06a;padding-bottom:8px;transition:color .3s}.scene-text-link:hover{color:var(--gold2)}.scene-signature{display:flex;align-items:center;gap:12px;margin-top:45px;color:#d8c8ca}.scene-signature>span{width:45px;height:1px;background:var(--gold)}.scene-signature small{font-size:10px}.scene-signature b{font:9px var(--sans);direction:ltr;letter-spacing:1.4px;color:#a99498}.scene-copy-lower{top:auto;bottom:17%;left:clamp(30px,11vw,180px);right:auto;max-width:500px;opacity:0;transform:translateY(45px)}.scene-copy-lower h2{font-size:clamp(35px,4.7vw,65px);font-weight:300;line-height:1.65;margin:15px 0}.scene-copy-lower em{font-family:var(--serif);font-style:normal;color:var(--gold2)}.scene-copy-lower p{max-width:420px}.scene-button-soft{background:#ffffff12;color:white;border:1px solid #d8b77988;backdrop-filter:blur(12px)}.scene-index{position:absolute;z-index:7;bottom:55px;right:clamp(30px,5vw,80px);display:flex;align-items:center;gap:12px;color:#e7d8db;font:12px var(--serif);direction:ltr}.scene-index span:first-child{color:var(--gold2)}.scene-index i{width:45px;height:1px;background:#c9a46c}.scene-index small{font:8px var(--sans);letter-spacing:2px;color:#ad9ba1;margin-left:8px}.scene-scroll{position:absolute;z-index:7;bottom:50px;left:clamp(30px,5vw,80px);display:flex;align-items:center;gap:13px;color:#c5b5b9;font-size:9px}.scene-scroll-line{height:44px;width:1px;background:linear-gradient(var(--gold2),transparent);animation:scrollLine 1.8s ease-in-out infinite}.scene-edge-glow{position:absolute;z-index:4;inset:22px;border:1px solid #c8a46c18;pointer-events:none}#heroParticles{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.7}.visual-stage>*:not(#heroParticles):not(.visual-photo):not(.visual-vignette):not(.visual-glow){z-index:5}
+.benefit-wrap{position:relative;z-index:10;max-width:1300px;padding:0 28px;margin:-42px auto 0}.benefit-glass{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;padding:27px 25px;background:linear-gradient(120deg,#241a20eF,#161116f2);border:1px solid #c7a36a47;box-shadow:0 22px 65px #0008;backdrop-filter:blur(24px)}.benefit-item{display:flex;align-items:center;justify-content:center;gap:15px;padding:6px 12px}.benefit-icon{font-size:27px;color:var(--gold2);text-shadow:0 0 20px #c7a36a44}.benefit-item strong{display:block;font-size:12px;font-weight:600;color:#f6e8eb}.benefit-item small{display:block;margin-top:6px;font-size:9px;color:#ae9da4}.benefit-divider{height:38px;width:1px;background:linear-gradient(transparent,#c7a36a6b,transparent)}
+.spline-experience{padding:125px clamp(25px,7vw,110px);background:radial-gradient(ellipse at 18% 55%,#442b3b 0%,#1a1119 40%,#0d090e 100%);overflow:hidden;position:relative}.spline-experience:before{content:"";position:absolute;width:620px;height:620px;border:1px solid #c7a36a20;border-radius:50%;left:-320px;top:-180px;box-shadow:0 0 0 50px #c7a36a08,0 0 0 100px #c7a36a05}.spline-inner{max-width:1300px;margin:auto;display:grid;grid-template-columns:.75fr 1.25fr;align-items:center;gap:70px;position:relative}.spline-copy h2{font-size:clamp(35px,4.8vw,62px);font-weight:300;line-height:1.75;margin:20px 0}.spline-copy h2 em{font-family:var(--serif);font-style:normal;color:var(--gold2)}.spline-copy p{font-size:13px;line-height:2.6;color:#c8b7bd;max-width:400px}.spline-legend{display:flex;gap:22px;margin-top:35px;color:var(--gold2);font-size:9px;letter-spacing:2px;direction:ltr}.spline-frame{height:470px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#63485a,#211522 65%,#0a080c);border:1px solid #c7a36a44;box-shadow:0 35px 100px #0007}.spline-frame:after{content:"";position:absolute;inset:14px;border:1px solid #d8bc8a22;pointer-events:none;z-index:3}.spline-fallback{position:absolute;inset:0;display:grid;place-items:center;color:#e7c994;pointer-events:none}.spline-fallback span{font:clamp(80px,13vw,160px) var(--serif);letter-spacing:12px;opacity:.22}.spline-fallback i{position:absolute;top:20%;right:22%;font-style:normal;font-size:30px;color:var(--gold2)}.spline-fallback small{position:absolute;bottom:24%;font-size:10px;letter-spacing:4px;direction:ltr}.spline-frame spline-viewer{position:absolute;inset:0;width:100%;height:100%;z-index:2;display:block}.spline-frame-label{position:absolute;z-index:4;bottom:22px;left:25px;color:#eedfc5;font-size:8px;letter-spacing:2px;direction:ltr;text-shadow:0 1px 5px #000}
+.products-section{padding:125px clamp(25px,7vw,110px) 115px;background:linear-gradient(180deg,#0b080c,#120c12 50%,#0b080c);position:relative;overflow:hidden}.products-section:before{content:"";position:absolute;width:600px;height:600px;right:-400px;top:20%;border-radius:50%;background:#c18c6b0c;filter:blur(40px)}.section-heading{text-align:center;max-width:750px;margin:0 auto 55px;position:relative}.section-kicker{font-size:9px;letter-spacing:3px;color:var(--gold2);direction:ltr}.section-kicker span{font-size:16px;margin-left:10px}.section-heading h2{font-size:clamp(36px,4.8vw,60px);font-weight:300;margin:12px 0 5px}.section-heading h2 em{font-family:var(--serif);font-style:normal;color:var(--gold2)}.section-heading p{font-size:12px;color:#b5a4aa}.product-toolbar{max-width:1320px;margin:0 auto 30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.category-filters{display:flex;gap:9px;flex-wrap:wrap}.filter-chip{background:#ffffff08;border:1px solid #ffffff20;color:#d8c9cd;padding:10px 17px;font-size:10px;transition:all .3s}.filter-chip span{color:var(--gold2);margin-right:7px}.filter-chip:hover,.filter-chip.active{background:#c7a36a;color:#1b1215;border-color:#c7a36a}.filter-chip.active span{color:#1b1215}.sort-control{display:flex;align-items:center;gap:12px;color:#a99ba0;font-size:10px}.sort-control select{appearance:none;background:#171017 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23c7a36a'/%3E%3C/svg%3E") no-repeat left 12px center;border:1px solid #ffffff22;color:#e8dadd;padding:10px 14px 10px 32px;outline:0;font-size:10px}.product-grid{max-width:1320px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.product-card{background:linear-gradient(155deg,#f6eee8,#ded1cc);color:#261b20;padding:0 0 18px;position:relative;min-width:0;overflow:hidden;transform-style:preserve-3d;transition:box-shadow .4s,border-color .4s;box-shadow:0 15px 40px #0002;border:1px solid #fff4}.product-card:hover{box-shadow:0 30px 65px #0007;border-color:#d6b77c}.product-image-wrap{height:330px;position:relative;overflow:hidden;background:#d6c6c1}.product-image{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .5s}.product-card:hover .product-image{transform:scale(1.065);filter:saturate(1.08)}.product-image-wrap:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#1d13151a);pointer-events:none}.product-tag{position:absolute;z-index:3;top:15px;right:15px;padding:7px 12px;background:#f9f0e5e8;color:#75532d;font-size:9px;backdrop-filter:blur(8px)}.wish-button{position:absolute;z-index:4;top:13px;left:13px;width:34px;height:34px;border:1px solid #fff8;background:#21171b88;color:white;border-radius:50%;font-size:18px;transition:all .3s;backdrop-filter:blur(8px)}.wish-button:hover,.wish-button.liked{background:var(--gold);color:#21171b;border-color:var(--gold);transform:scale(1.08)}.image-index{position:absolute;z-index:3;bottom:14px;left:14px;color:#fff;font-size:8px;letter-spacing:2px;direction:ltr;text-shadow:0 1px 5px #000}.product-details{padding:19px 18px 0}.product-brand{font-size:8px;letter-spacing:2px;color:#9b7954;direction:ltr;text-align:right}.product-details h3{margin:8px 0 10px;font-size:13px;font-weight:700;color:#2c2025}.product-rating{display:flex;align-items:center;gap:8px}.product-rating span{color:#bd965f;letter-spacing:2px;font-size:11px}.product-rating small{font-size:9px;color:#806d72}.product-buy-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:17px;padding-top:14px;border-top:1px solid #4a35351c}.product-buy-row>strong{font-size:12px;white-space:nowrap}.product-buy-row>strong small{font-size:9px;font-weight:400;color:#76666a}.add-button{border:1px solid #8e6d4c;background:#2c2025;color:#fff6ee;padding:10px 12px;font-size:9px;white-space:nowrap;transition:all .3s}.add-button span{font-size:15px;color:var(--gold2);margin-right:4px}.add-button:hover{background:#b18b5d;border-color:#b18b5d;color:#1e1518;transform:translateY(-2px)}.add-button:hover span{color:#1e1518}.empty-state{text-align:center;color:#d3c3c6;padding:40px}.catalog-note{max-width:1320px;margin:26px auto 0;text-align:center;color:#786b71;font-size:9px}
+.beauty-lab{padding:130px clamp(25px,7vw,110px);background:radial-gradient(ellipse at 85% 50%,#4a2634 0%,#1d111a 42%,#0b080c 100%);overflow:hidden}.beauty-lab-inner{max-width:1250px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(50px,8vw,120px)}.beauty-lab-visual{height:540px;max-width:460px;width:100%;margin:auto;position:relative;isolation:isolate}.beauty-lab-visual:before{content:"";position:absolute;inset:28px -24px -24px 24px;border:1px solid #c7a36a6b;z-index:-1}.beauty-lab-visual img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(.83);border-radius:220px 220px 4px 4px;box-shadow:0 35px 80px #0008}.beauty-lab-visual:after{content:"";position:absolute;inset:0;border-radius:220px 220px 4px 4px;background:linear-gradient(0deg,#1d0f18a8,transparent 35%);pointer-events:none}.beauty-lab-orbit{position:absolute;inset:-45px -55px;border:1px solid #c7a36a35;border-radius:50%;z-index:-2;animation:orbitSpin 34s linear infinite}.beauty-lab-orbit:before,.beauty-lab-orbit:after{content:"✧";position:absolute;color:var(--gold2);font-size:22px}.beauty-lab-orbit:before{top:9%;left:27%}.beauty-lab-orbit:after{bottom:13%;right:20%}.beauty-tint{position:absolute;inset:0;z-index:2;border-radius:220px 220px 4px 4px;background:radial-gradient(ellipse at 52% 47%,var(--makeup,#a64055) 0%,transparent 29%);mix-blend-mode:multiply;opacity:.38;transition:background .55s,opacity .45s;pointer-events:none}.beauty-lab-stamp{position:absolute;bottom:24px;left:20px;z-index:4;color:#fff;display:flex;flex-direction:column}.beauty-lab-stamp span{font:30px var(--serif);letter-spacing:4px}.beauty-lab-stamp small{font-size:8px;letter-spacing:2px;color:var(--gold2)}.beauty-lab-copy h2{font-size:clamp(38px,5vw,65px);font-weight:300;line-height:1.8;margin:20px 0}.beauty-lab-copy h2 em{font-family:var(--serif);font-style:normal;color:var(--gold2)}.beauty-lab-copy p{font-size:13px;line-height:2.7;color:#c7b5bb;max-width:460px}.shade-picker{display:flex;gap:15px;margin-top:34px}.shade-dot{width:36px;height:36px;border-radius:50%;border:4px solid #2a1c24;background:var(--shade);box-shadow:0 0 0 1px #e8c99a66;transition:transform .3s,box-shadow .3s}.shade-dot:hover{transform:scale(1.15)}.shade-dot.selected{box-shadow:0 0 0 2px var(--gold2),0 0 22px var(--shade);transform:scale(1.1)}.shade-caption{display:block;margin-top:18px;color:var(--gold2);font-size:9px;letter-spacing:2px;direction:ltr;text-align:right}
+.quote-band{position:relative;overflow:hidden;padding:115px 30px 105px;text-align:center;background:linear-gradient(110deg,#291a24,#120c12 60%,#2b1d24);border-top:1px solid #c7a36a22;border-bottom:1px solid #c7a36a22}.quote-band:before,.quote-band:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #c7a36a21;border-radius:50%;top:50%;transform:translateY(-50%)}.quote-band:before{left:-190px}.quote-band:after{right:-190px}.quote-band p{position:relative;z-index:2;margin:0 auto;max-width:900px;font-size:clamp(23px,3.8vw,43px);line-height:2.1;font-weight:300}.quote-band p em{font-family:var(--serif);font-style:normal;color:var(--gold2)}.quote-signature{display:block;margin-top:26px;font-size:9px;letter-spacing:4px;color:#a9959b;direction:ltr}.quote-orbit{position:absolute;top:25px;left:50%;transform:translateX(-50%);font-size:25px;color:var(--gold2);animation:floatGlow 4s ease-in-out infinite}
+.newsletter-section{padding:95px clamp(25px,8vw,130px);display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;background:linear-gradient(120deg,#241620,#130d14)}.newsletter-section h2{font-size:clamp(30px,4.3vw,52px);font-weight:300;margin:17px 0}.newsletter-section h2 em{font-family:var(--serif);font-style:normal;color:var(--gold2)}.newsletter-section p{color:#baaab1;font-size:12px}.newsletter-form{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid #c7a36a88;gap:10px}.newsletter-form input{background:transparent;border:0;padding:16px 5px;color:white;outline:0;font-size:12px;min-width:0}.newsletter-form input::placeholder{color:#97858c}.newsletter-form button{background:var(--gold);border:0;color:#201519;padding:0 22px;font-size:11px;font-weight:800;transition:filter .3s}.newsletter-form button:hover{filter:brightness(1.12)}.newsletter-form button span{font-size:18px;margin-right:8px}.newsletter-form small{grid-column:1/-1;color:#8f7e85;font-size:9px;padding:7px 0}.site-footer{background:#09070a;padding:65px clamp(25px,7vw,110px) 25px;border-top:1px solid #ffffff10}.footer-main{max-width:1300px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:45px;padding-bottom:55px}.footer-brand-block p{color:#97888e;font-size:11px;line-height:2.5;max-width:270px;margin-top:18px}.footer-brand{margin-bottom:20px}.footer-links,.footer-contact{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.footer-links strong,.footer-contact strong{color:var(--gold2);font-size:12px;margin-bottom:8px}.footer-links a,.footer-contact a,.footer-contact p{color:#a99aa0;font-size:10px;margin:0;transition:color .3s}.footer-links a:hover,.footer-contact a:hover{color:var(--gold2)}.social-links{display:flex;gap:8px;margin-top:5px}.social-links a{width:31px;height:31px;border:1px solid #c7a36a4a;display:grid;place-items:center;color:var(--gold2);font-size:9px;transition:all .3s}.social-links a:hover{background:var(--gold);color:#1a1216}.footer-bottom{max-width:1300px;margin:auto;border-top:1px solid #ffffff18;padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:#71646a;font-size:9px}.footer-bottom b{color:var(--gold2);margin-right:7px}
+.cart-backdrop{position:fixed;inset:0;background:#050306b8;backdrop-filter:blur(5px);z-index:100;opacity:0;visibility:hidden;transition:all .35s}.cart-backdrop.open{opacity:1;visibility:visible}.cart-drawer{position:fixed;z-index:101;top:0;left:0;bottom:0;width:min(460px,100%);background:#171017;color:#f7edf0;box-shadow:20px 0 70px #0008;transform:translateX(-105%);transition:transform .55s var(--ease);display:flex;flex-direction:column;padding:30px}.cart-drawer.open{transform:translateX(0)}.drawer-head{display:flex;align-items:flex-start;justify-content:space-between;padding-bottom:25px;border-bottom:1px solid #ffffff1b}.drawer-head .eyebrow{justify-content:flex-start}.drawer-head h2{font-weight:300;font-size:27px;margin:13px 0 0}.drawer-head h2 span{color:var(--gold2);font-size:13px}.drawer-close{border:1px solid #ffffff28;background:none;color:#f5e9ec;width:38px;height:38px;font-size:24px}.cart-items{overflow:auto;flex:1;padding:20px 0}.cart-empty{height:100%;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.cart-empty>span{font-size:45px;color:var(--gold2)}.cart-empty strong{font-size:14px;margin-top:15px}.cart-empty p{font-size:11px;color:#a99aa0}.button-primary{border:1px solid var(--gold);background:var(--gold);color:#1c1317;padding:12px 20px;margin-top:15px;font-size:11px}.cart-row{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid #ffffff17}.cart-row img{width:70px;height:80px;object-fit:cover;background:#d9cbc3}.cart-row h4{font-size:11px;margin:0 0 7px}.cart-row small{color:var(--gold2);font-size:10px}.quantity-control{display:flex;align-items:center;gap:9px;margin-top:10px}.quantity-control button,.remove-item{width:24px;height:24px;border:1px solid #ffffff2b;background:none;color:#f7edf0}.remove-item{color:#d39aa8}.drawer-foot{padding-top:20px;border-top:1px solid #ffffff1b}.cart-total{display:flex;justify-content:space-between;font-size:12px;margin-bottom:18px}.cart-total strong{color:var(--gold2)}.checkout-button{width:100%;border:0;background:linear-gradient(100deg,#e1c18c,#b58b57);color:#201519;padding:15px;font-size:12px;font-weight:800}.checkout-button span{font-size:17px;margin-right:12px}.drawer-foot>small{display:block;color:#8c7c82;font-size:9px;text-align:center;margin-top:12px}.toast{position:fixed;z-index:130;bottom:25px;left:50%;transform:translate(-50%,25px);background:#241820;border:1px solid #c7a36a77;color:#f9edf0;padding:13px 22px;font-size:11px;opacity:0;visibility:hidden;transition:all .35s;box-shadow:0 16px 40px #0008}.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}.back-to-top{position:fixed;bottom:22px;right:22px;z-index:70;width:42px;height:42px;border:1px solid #c7a36a66;background:#120d13d9;color:var(--gold2);font-size:19px;opacity:0;visibility:hidden;transform:translateY(12px);transition:all .3s;backdrop-filter:blur(10px)}.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.reveal{opacity:1;transform:none}.js-motion .reveal{opacity:0;transform:translateY(30px)}.product-card.is-filtered-out{display:none!important}.site-header a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+@keyframes scrollLine{0%,100%{transform:scaleY(.5);transform-origin:top;opacity:.4}50%{transform:scaleY(1);transform-origin:top;opacity:1}}@keyframes orbitSpin{to{transform:rotate(360deg)}}@keyframes floatGlow{50%{transform:translate(-50%,-9px) rotate(12deg);text-shadow:0 0 22px #c7a36a}}@keyframes cardShine{to{left:130%}}
+@media(max-width:1100px){.header-search{width:150px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}.product-image-wrap{height:390px}.spline-inner{gap:35px}.footer-main{grid-template-columns:1.2fr 1fr 1fr}.footer-contact{grid-column:2/-1}.benefit-glass{padding:22px 12px}.benefit-item{gap:10px}.benefit-item strong{font-size:11px}}
+@media(max-width:760px){.site-header{height:75px;padding:0 20px}.site-header.scrolled{height:67px}.header-inner{grid-template-columns:1fr auto;gap:10px}.main-nav{display:none}.header-actions{gap:8px}.header-search{width:min(36vw,170px)}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:9px}.menu-toggle span{width:22px;height:1px;background:#f2e7e9;transition:transform .3s}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(6px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-6px) rotate(-45deg)}.mobile-nav{position:absolute;display:flex;flex-direction:column;gap:0;top:100%;right:0;left:0;background:#120d13f7;border-bottom:1px solid #c7a36a44;max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}.mobile-nav.open{max-height:310px}.mobile-nav a{padding:16px 25px;border-top:1px solid #ffffff10;color:#eee0e5;font-size:12px}.visual-story{min-height:720px;height:100svh}.visual-photo{background-image:linear-gradient(90deg,#09070a35,#09070acb 100%),linear-gradient(0deg,#09070a 0%,transparent 65%),url("assets/vanity-chaos.webp"),url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1500&q=85");background-position:42% center}.visual-stage:after{margin:10px}.scene-copy-top{right:28px;left:25px;top:21%;max-width:560px}.scene-copy-lower{left:25px;right:25px;bottom:17%}.hero-script{font-size:58px}.hero-title-main{font-size:48px}.scene-copy p{font-size:11px;line-height:2.3}.scene-signature{margin-top:28px}.scene-index{bottom:27px;right:28px}.scene-scroll{bottom:22px;left:28px}.benefit-wrap{padding:0 14px;margin-top:-22px}.benefit-glass{grid-template-columns:1fr 1fr;gap:16px;padding:20px 9px}.benefit-divider{display:none}.benefit-item{justify-content:flex-start;padding:7px 10px}.benefit-icon{font-size:22px}.benefit-item strong{font-size:10px}.benefit-item small{font-size:8px}.spline-experience,.products-section,.beauty-lab{padding:80px 20px}.spline-inner{grid-template-columns:1fr;gap:25px}.spline-copy h2{font-size:42px}.spline-copy p{font-size:11px}.spline-frame{height:350px}.product-toolbar{align-items:flex-start;flex-direction:column}.product-grid{gap:12px}.product-image-wrap{height:280px}.product-details{padding:14px 12px 0}.product-details h3{font-size:11px}.product-buy-row{align-items:flex-start;flex-direction:column}.product-buy-row>strong{font-size:11px}.add-button{width:100%}.beauty-lab-inner{grid-template-columns:1fr;gap:60px}.beauty-lab-visual{height:430px;max-width:340px}.beauty-lab-copy{text-align:center}.beauty-lab-copy .eyebrow{justify-content:center}.beauty-lab-copy p{margin-inline:auto}.shade-picker{justify-content:center}.shade-caption{text-align:center}.quote-band{padding:80px 25px}.newsletter-section{padding:70px 25px;grid-template-columns:1fr;gap:24px}.footer-main{grid-template-columns:1fr 1fr;gap:35px}.footer-brand-block{grid-column:1/-1}.footer-contact{grid-column:auto}.footer-bottom{flex-direction:column;gap:12px}.cursor-dot,.cursor-ring{display:none}}
+@media(max-width:480px){.header-search{width:115px}.header-search input{font-size:9px}.header-search svg{width:15px}.brand-name{font-size:27px}.brand-crown{font-size:21px}.brand-caption{font-size:7px}.scene-copy-top{top:20%}.hero-script{font-size:49px}.hero-title-main{font-size:40px}.scene-crown{font-size:31px;margin:20px 0 3px}.scene-actions{gap:16px}.scene-button{padding:13px 16px;font-size:10px}.scene-text-link{font-size:9px}.scene-signature{gap:8px}.scene-signature b{font-size:7px}.product-grid{grid-template-columns:1fr 1fr}.product-image-wrap{height:220px}.product-details h3{min-height:36px}.product-buy-row>strong{font-size:10px}.add-button{font-size:8px;padding:10px 7px}.filter-chip{padding:9px 12px}.sort-control{width:100%;justify-content:space-between}.sort-control select{flex:1}.spline-frame{height:290px}.beauty-lab-visual{height:380px}.newsletter-form{grid-template-columns:1fr auto}.newsletter-form button{padding:0 13px}.footer-main{gap:28px 20px}.site-footer{padding:50px 20px 22px}.cart-drawer{padding:22px}.scene-index small{display:none}}
+@media(hover:none),(pointer:coarse){.cursor-dot,.cursor-ring{display:none}.product-card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.cursor-dot,.cursor-ring{display:none}.js-motion .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div id="scrollProgress" aria-hidden="true"></div>
-<div class="announcement">ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان <span>✦</span> تجربه‌ای از زیبایی ناب</div>
-<header><div class="wrap nav">
-  <nav class="navlinks"><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#story">داستان عفیف</a><a href="#tryon">تست زیبایی</a></nav>
-  <button class="iconbtn menu-toggle" id="menuOpen" aria-label="باز کردن منو">☰</button>
-  <a class="brand" href="#"><strong>عفیف</strong><small>BEAUTY • EST. 2026</small></a>
-  <div class="navtools"><button class="iconbtn" aria-label="جستجو">⌕</button><button class="iconbtn" aria-label="علاقه‌مندی‌ها">♡</button><button class="iconbtn" aria-label="سبد خرید">♧<span class="cart-count" id="cartCount">0</span></button></div>
-</div></header>
-<nav class="mobile-menu" id="mobileMenu"><button id="menuClose" aria-label="بستن">×</button><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات منتخب</a><a href="#story">داستان عفیف</a><a href="#tryon">تجربه تست زیبایی</a></nav>
-<main>
-<section class="hero"><canvas id="three-bg"></canvas><div class="wrap hero-grid">
-  <div class="hero-copy"><div class="hero-kicker">THE ART OF BEAUTY — COLLECTION 01</div><h1>زیبایی تو،<br><em>امضای توست.</em></h1><p>در جهان عفیف، زیبایی فقط یک انتخاب نیست؛ تجربه‌ای لطیف از مراقبت، درخشش و اعتمادبه‌نفس است. با انتخاب‌هایی که برای تو و درخشش بی‌همتایت گردآوری شده‌اند.</p><div class="hero-actions"><a class="btn" href="#products">کشف مجموعه <span class="arrow">←</span></a><a class="text-link" href="#story">داستان عفیف</a></div></div>
-  <div class="hero-visual"><div class="hero-orbit"></div><span class="spark s1 lottie-spark" id="lottieSpark" aria-hidden="true">✧</span><span class="spark s2">✦</span><img class="hero-photo" src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1100&q=88" alt="آرایش لوکس و زیبایی چهره مدل"><div class="floating-card one"><b>زیبایی در جزئیات</b><small>BEAUTY IN EVERY DETAIL</small></div><div class="floating-card two"><b class="serif" style="font-size:25px;color:#b58a54">01 / 06</b><small>THE NEW ESSENTIALS</small></div></div>
-</div></section>
-<div class="marquee"><div class="marquee-track"><span>THE ART OF BEAUTY</span><i>✦</i><span>عفیف؛ انتخابی برای درخشش تو</span><i>✦</i><span>BEAUTY IS A RITUAL</span><i>✦</i><span>THE ART OF BEAUTY</span><i>✦</i><span>عفیف؛ انتخابی برای درخشش تو</span><i>✦</i><span>BEAUTY IS A RITUAL</span><i>✦</i></div></div>
-<section class="section wrap" id="categories"><div class="section-head reveal"><div><div class="eyebrow">EXPLORE THE WORLD</div><h2>دنیای زیبایی <span class="gold">عفیف</span></h2></div><p>از مراقبت روزانه تا لحظه‌های خاص؛ مجموعه‌ای از انتخاب‌های ظریف برای تمام سلیقه‌ها.</p></div>
-<div class="category-grid">
-<a class="category reveal" href="#products"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="محصولات مراقبت از پوست"><div class="cat-label"><small>01 / SKINCARE</small><b>مراقبت پوست</b><span>آرامش و لطافت روزانه ←</span></div></a>
-<a class="category reveal" href="#products"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=85" alt="لوازم آرایش رنگی"><div class="cat-label"><small>02 / MAKEUP</small><b>آرایش صورت</b><span>هنر بیان زیبایی ←</span></div></a>
-<a class="category reveal" href="#products"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=85" alt="عطر و رایحه"><div class="cat-label"><small>03 / FRAGRANCE</small><b>عطر و رایحه</b><span>امضای فراموش‌نشدنی ←</span></div></a>
-<a class="category reveal" href="#products"><img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=85" alt="محصولات مراقبت مو"><div class="cat-label"><small>04 / HAIRCARE</small><b>مراقبت مو</b><span>درخشش از ریشه تا نوک ←</span></div></a>
-</div></section>
-<section class="section featured" id="products"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">THE CURATED EDIT</div><h2>منتخب‌های <span class="gold">درخشان</span></h2></div><p>محصولاتی که با وسواس انتخاب شده‌اند تا بخشی از آیین زیبایی هر روز تو باشند.</p></div>
-<div class="filter-row"><button class="filter active" data-filter="all">همه محصولات</button><button class="filter" data-filter="skin">مراقبت پوست</button><button class="filter" data-filter="makeup">آرایشی</button><button class="filter" data-filter="fragrance">عطر و رایحه</button></div>
-<div class="products">
-<article class="product reveal" data-category="skin"><div class="product-media"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" alt="سرم مراقبت پوست"><span class="tag">پرفروش</span><button class="quick add-cart">افزودن به سبد خرید +</button></div><div class="product-info"><small>SKINCARE / SERUM</small><h3>سرم درخشان‌کننده ویتامین C</h3><div class="price"><b>۸۹۰,۰۰۰ تومان</b><button class="heart" aria-label="افزودن به علاقه‌مندی">♡</button></div></div></article>
-<article class="product reveal" data-category="makeup"><div class="product-media"><img src="https://images.unsplash.com/photo-1631214540242-7a8a4c7f7f8b?auto=format&fit=crop&w=700&q=85" alt="رژ لب لوکس"><span class="tag">انتخاب سردبیر</span><button class="quick add-cart">افزودن به سبد خرید +</button></div><div class="product-info"><small>MAKEUP / LIP COLOR</small><h3>رژ لب مخملی رزگلد</h3><div class="price"><b>۶۴۰,۰۰۰ تومان</b><button class="heart" aria-label="افزودن به علاقه‌مندی">♡</button></div></div></article>
-<article class="product reveal" data-category="fragrance"><div class="product-media"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85" alt="شیشه عطر لوکس"><span class="tag">جدید</span><button class="quick add-cart">افزودن به سبد خرید +</button></div><div class="product-info"><small>FRAGRANCE / EAU DE PARFUM</small><h3>ادوپرفیوم بلومینگ رز</h3><div class="price"><b>۲,۴۵۰,۰۰۰ تومان</b><button class="heart" aria-label="افزودن به علاقه‌مندی">♡</button></div></div></article>
-<article class="product reveal" data-category="skin"><div class="product-media"><img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85" alt="کرم مرطوب کننده"><span class="tag">مراقبت روزانه</span><button class="quick add-cart">افزودن به سبد خرید +</button></div><div class="product-info"><small>SKINCARE / MOISTURIZER</small><h3>کرم آبرسان ابریشمی</h3><div class="price"><b>۷۸۰,۰۰۰ تومان</b><button class="heart" aria-label="افزودن به علاقه‌مندی">♡</button></div></div></article>
-</div></div></section>
-<section class="story" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1100&q=88" alt="پرتره زیبایی زن با نورپردازی لطیف"></div><div class="story-copy reveal"><div class="eyebrow">A LITTLE MORE ABOUT US</div><h2>زیبایی، از لحظه‌ای آغاز می‌شود که <span class="gold">خودت را انتخاب می‌کنی.</span></h2><p>عفیف با یک باور شکل گرفت: هر فرد شایسته تجربه‌ای دلنشین، مطمئن و الهام‌بخش از زیبایی است. ما به جزئیات اهمیت می‌دهیم؛ از انتخاب محصول تا لحظه‌ای که بسته‌ات را با لبخند باز می‌کنی.</p><a class="btn" href="#categories">بیشتر با عفیف آشنا شو <span class="arrow">←</span></a></div></section>
-<section class="spline-experience" id="spline-experience">
- <div class="wrap spline-layout">
-  <div class="spline-copy">
-   <div class="eyebrow">INTERACTIVE 3D EXPERIENCE</div>
-   <h2>زیبایی را <span class="gold">سه‌بعدی</span> تجربه کن.</h2>
-   <p>در فضای تعاملی عفیف، جزئیات را از زاویه‌ای تازه کشف کن. این صحنه‌ی نمونه با Spline اجرا می‌شود و می‌تواند با مدل سه‌بعدی اختصاصی محصولات عفیف جایگزین شود.</p>
-   <div class="spline-meta"><span>LIVE 3D SCENE</span><span>MOVE · EXPLORE · INTERACT</span></div>
-  </div>
-  <div class="spline-stage">
-   <div class="spline-placeholder" aria-hidden="true"><span>AFIF</span><i>✦</i></div>
-   <spline-viewer id="afifSpline" url="https://prod.spline.design/iEAs8HJFu91daMOq/scene.splinecode" loading="lazy" events-target="global"></spline-viewer>
-   <div class="spline-caption">SPLINE 3D · INTERACTIVE SAMPLE SCENE</div>
-  </div>
- </div>
-</section>
-<section class="section tryon" id="tryon"><div class="wrap try-grid"><div class="try-copy reveal"><div class="eyebrow">VIRTUAL BEAUTY MOMENT</div><h2>با یک لمس،<br><span class="gold">تفاوت را ببین.</span></h2><p>رنگی را انتخاب کن و حال‌وهوای آرایشت را تغییر بده. این تجربه نمایشی، شروعی برای انتخاب رنگ دلخواه توست.</p><div class="try-controls"><button class="shade selected" style="background:#b95c70" data-color="#b95c70" aria-label="رز کلاسیک"></button><button class="shade" style="background:#8c394c" data-color="#8c394c" aria-label="زرشکی"></button><button class="shade" style="background:#c88778" data-color="#c88778" aria-label="هلویی"></button><button class="shade" style="background:#a66b83" data-color="#a66b83" aria-label="موو"></button><button class="shade" style="background:#a34e52" data-color="#a34e52" aria-label="قرمز"></button></div><small style="font-size:10px;color:#907c82">برای مشاهده تغییر، یکی از رنگ‌ها را لمس کن.</small></div><div class="try-stage"><div class="try-frame"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=88" alt="چهره مدل برای تجربه رنگ آرایش"><div class="makeup-overlay" id="makeupOverlay"></div></div><div class="try-note">AFIF BEAUTY LAB · COLOR PLAY</div></div></div></section>
-<section class="section wrap" style="padding-top:75px;padding-bottom:75px"><div class="benefits"><div class="benefit"><div class="symbol">✧</div><b>انتخاب باکیفیت</b><small>توجه به اصالت و کیفیت محصولات</small></div><div class="benefit"><div class="symbol">♧</div><b>ارسال مطمئن</b><small>بسته‌بندی امن و رسیدگی دقیق</small></div><div class="benefit"><div class="symbol">♡</div><b>همراهی عفیف</b><small>پاسخ‌گویی و پشتیبانی مشتریان</small></div><div class="benefit"><div class="symbol">✦</div><b>تجربه‌ای دلنشین</b><small>از انتخاب تا دریافت سفارش</small></div></div></section>
-<section class="section wrap" style="padding-top:30px"><div class="section-head reveal"><div><div class="eyebrow">BEAUTY JOURNAL</div><h2>الهام‌هایی برای <span class="gold">زیباتر زیستن</span></h2></div><p>نگاهی تازه به آیین مراقبت، رنگ‌ها و ظرافت‌های کوچک زندگی.</p></div><div class="editorial"><a class="editorial-card reveal" href="#tryon"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1100&q=85" alt="آرایش طبیعی و لطیف"><div class="editorial-text"><small>THE BEAUTY NOTE · 01</small><h3>راز یک آرایش طبیعی و ماندگار</h3></div></a><a class="editorial-card reveal" href="#categories"><img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=85" alt="مراقبت و زیبایی"><div class="editorial-text"><small>THE BEAUTY NOTE · 02</small><h3>آیین کوچک مراقبت از خود</h3></div></a></div></section>
-<section class="newsletter"><div class="eyebrow" style="justify-content:center">A NOTE FROM AFIF</div><h2>نامه‌های کوچک زیبایی</h2><p>برای دریافت تازه‌ترین مجموعه‌ها و الهام‌های عفیف، همراه ما باش.</p><form class="subscribe" id="subscribe"><input type="email" placeholder="آدرس ایمیل تو" aria-label="آدرس ایمیل" required><button type="submit">عضویت ←</button></form></section>
-</main>
-<footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand">عفیف</div><p>زیبایی در جزئیات است. با عفیف، هر روز فرصتی تازه برای درخشش و مراقبت از خودت بساز.</p></div><div><h4>دسترسی سریع</h4><a href="#categories">دسته‌بندی محصولات</a><a href="#products">محصولات منتخب</a><a href="#story">درباره عفیف</a></div><div><h4>راهنمای مشتریان</h4><a href="#">راهنمای خرید</a><a href="#">رویه ارسال سفارش</a><a href="#">پرسش‌های متداول</a></div><div><h4>همراه عفیف</h4><a href="#">اینستاگرام</a><a href="#">تماس با ما</a><a href="mailto:hello@afifbeauty.com">hello@afifbeauty.com</a></div></div><div class="copyright"><span>© 2026 AFIF BEAUTY. ALL RIGHTS RESERVED.</span><span>ساخته‌شده با عشق به زیبایی و ظرافت</span></div></div></footer>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="عفیف، صفحه اصلی">
+        <span class="brand-crown" aria-hidden="true">♛</span>
+        <span class="brand-name">عفیف</span>
+        <span class="brand-caption">BEAUTY HOUSE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a class="nav-link active" href="#story">خانه</a>
+        <a class="nav-link" href="#products">محصولات</a>
+        <a class="nav-link" href="#benefits">مزایای خرید</a>
+        <a class="nav-link" href="#newsletter">خبرنامه</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="header-search" aria-label="جست‌وجوی محصولات">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="headerSearch" type="search" placeholder="جست‌وجوی محصول..." autocomplete="off">
+        </label>
+        <button class="icon-button cart-trigger" id="cartOpen" aria-label="باز کردن سبد خرید">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="9.5" cy="20" r="1.3"></circle><circle cx="18" cy="20" r="1.3"></circle></svg>
+          <span class="cart-count" id="cartCount">۰</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#story">خانه</a>
+      <a href="#products">محصولات</a>
+      <a href="#benefits">مزایای خرید</a>
+      <a href="#newsletter">خبرنامه</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="visual-story" id="story" aria-labelledby="heroTitle">
+      <div class="visual-stage" id="visualStage">
+        <canvas id="heroParticles" aria-hidden="true"></canvas>
+        <div class="visual-photo" id="visualPhoto" role="img" aria-label="خانمی در حال آرایش در برابر آینه، میان لوازم آرایشی پراکنده"></div>
+        <div class="visual-vignette" aria-hidden="true"></div>
+        <div class="visual-glow" aria-hidden="true"></div>
+
+        <div class="scene-copy scene-copy-top" id="heroCopy">
+          <span class="scene-kicker"><i></i> THE ART OF BEAUTY <b>✦</b></span>
+          <div class="scene-crown" aria-hidden="true">♛</div><span class="hero-lottie" id="heroLottie" aria-hidden="true">✦</span>
+          <h1 id="heroTitle"><span class="hero-script">زیبایی،</span><span class="hero-title-main">امضای توست.</span></h1>
+          <p>در جهان عفیف، زیبایی از جزئیات آغاز می‌شود؛ از رنگی که انتخاب می‌کنی تا عطری که از تو به یادگار می‌ماند.</p>
+          <div class="scene-actions">
+            <a class="scene-button" href="#products">کشف انتخاب‌های عفیف <span>←</span></a>
+            <a class="scene-text-link" href="#benefits">تجربه‌ای فراتر از خرید <span>↗</span></a>
+          </div>
+          <div class="scene-signature"><span></span><small>زیبایی در جزئیات است</small><b>AFIF · BEAUTY HOUSE</b></div>
+        </div>
+
+        <div class="scene-copy scene-copy-lower" id="lowerCopy" aria-hidden="true">
+          <span class="scene-kicker"><i></i> A LITTLE MESS, A LOT OF MAGIC</span>
+          <h2>از دلِ رنگ‌ها،<br><em>جادوی زیبایی.</em></h2>
+          <p>رنگ‌ها آزادند، لحظه‌ها زنده‌اند و هر انتخاب می‌تواند امضای تازه‌ای از تو باشد.</p>
+          <a class="scene-button scene-button-soft" href="#products">دیدن محصولات <span>←</span></a>
+        </div>
+
+        <div class="scene-index"><span>01</span><i></i><span>02</span><small>AFIF / VISUAL STORY</small></div>
+        <a class="scene-scroll" href="#products" aria-label="رفتن به محصولات">
+          <span class="scene-scroll-line"></span><small>برای کشف بیشتر پایین برو</small>
+        </a>
+        <div class="scene-edge-glow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="benefit-wrap" id="benefits" aria-label="مزایای خرید از عفیف">
+      <div class="benefit-glass">
+        <div class="benefit-item">
+          <span class="benefit-icon">✧</span>
+          <div><strong>انتخاب باکیفیت</strong><small>محصولات منتخب زیبایی</small></div>
+        </div>
+        <span class="benefit-divider"></span>
+        <div class="benefit-item">
+          <span class="benefit-icon">♢</span>
+          <div><strong>تجربه خرید دلنشین</strong><small>از انتخاب تا تحویل</small></div>
+        </div>
+        <span class="benefit-divider"></span>
+        <div class="benefit-item">
+          <span class="benefit-icon">♡</span>
+          <div><strong>همراهی و پشتیبانی</strong><small>پاسخ‌گوی پرسش‌های شما</small></div>
+        </div>
+        <span class="benefit-divider"></span>
+        <div class="benefit-item">
+          <span class="benefit-icon">✺</span>
+          <div><strong>زیبایی با سلیقه تو</strong><small>انتخابی برای هر سبک</small></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="spline-experience" id="splineExperience">
+      <div class="spline-inner">
+        <div class="spline-copy reveal">
+          <span class="eyebrow"><i></i> AFIF 3D ATELIER</span>
+          <h2>از زیبایی،<br><em>یک جهان بساز.</em></h2>
+          <p>در آتلیه سه‌بعدی عفیف، زیبایی را از زاویه‌ای تازه ببین. صحنه تعاملی با حرکت نشانگر واکنش نشان می‌دهد و آماده جایگزینی با مدل اختصاصی محصولات برند است.</p>
+          <div class="spline-legend"><span>INTERACTIVE 3D</span><span>DESIGNED TO MOVE</span></div>
+        </div>
+        <div class="spline-frame reveal" id="splineFrame">
+          <div class="spline-fallback" aria-hidden="true"><span>AFIF</span><i>✦</i><small>BEAUTY IN MOTION</small></div>
+          <spline-viewer id="afifSpline" url="https://prod.spline.design/PBQQBw8bfXDhBo7w/scene.splinecode" events-target="global" background="rgba(18,10,16,1)"></spline-viewer>
+          <span class="spline-frame-label">SPLINE · LIVE 3D SCENE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading reveal">
+        <div class="section-kicker">THE AFIF SELECTION <span>✦</span></div>
+        <h2>انتخاب‌های <em>درخشان</em></h2>
+        <p>جزئیات کوچک، حس خوبِ بزرگ می‌سازند.</p>
+      </div>
+
+      <div class="product-toolbar reveal">
+        <div class="category-filters" role="group" aria-label="فیلتر دسته‌بندی محصولات">
+          <button class="filter-chip active" data-filter="all">همه محصولات <span>۰۴</span></button>
+          <button class="filter-chip" data-filter="makeup">آرایش</button>
+          <button class="filter-chip" data-filter="perfume">عطر</button>
+        </div>
+        <label class="sort-control"><span>مرتب‌سازی</span>
+          <select id="sortProducts" aria-label="مرتب‌سازی محصولات">
+            <option value="featured">منتخب عفیف</option>
+            <option value="low">ارزان‌ترین</option>
+            <option value="high">گران‌ترین</option>
+            <option value="name">نام محصول</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card reveal" data-category="makeup" data-name="رژ لب مک مدل روبی وو MAC Ruby Woo lipstick" data-price="1990000" data-order="1">
+          <div class="product-image-wrap">
+            <span class="product-tag">پرفروش</span>
+            <button class="wish-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+            <img src="assets/product-1.webp" data-fallback="https://images.unsplash.com/photo-1631214540242-7a8a4c7f7f8b?auto=format&fit=crop&w=900&q=88" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.removeAttribute('data-fallback')}" alt="رژ لب قرمز با بسته‌بندی مشکی و طلایی" class="product-image" loading="lazy" decoding="async">
+            <span class="image-index">01 / COLOR</span>
+          </div>
+          <div class="product-details">
+            <div class="product-brand">M·A·C COSMETICS</div>
+            <h3>رژ لب مک مدل Ruby Woo</h3>
+            <div class="product-rating"><span>★★★★★</span><small>۵.۰</small></div>
+            <div class="product-buy-row"><strong>۱,۹۹۰,۰۰۰ <small>تومان</small></strong><button class="add-button" data-id="1">افزودن به سبد <span>＋</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="perfume" data-name="عطر زنانه میس دیور Miss Dior Eau de Parfum" data-price="6990000" data-order="2">
+          <div class="product-image-wrap">
+            <span class="product-tag">محبوب</span>
+            <button class="wish-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+            <img src="assets/product-2.webp" data-fallback="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=88" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.removeAttribute('data-fallback')}" alt="بطری عطر صورتی لوکس" class="product-image" loading="lazy" decoding="async">
+            <span class="image-index">02 / SCENT</span>
+          </div>
+          <div class="product-details">
+            <div class="product-brand">DIOR · PARFUM</div>
+            <h3>عطر زنانه Miss Dior</h3>
+            <div class="product-rating"><span>★★★★★</span><small>۴.۹</small></div>
+            <div class="product-buy-row"><strong>۶,۹۹۰,۰۰۰ <small>تومان</small></strong><button class="add-button" data-id="2">افزودن به سبد <span>＋</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="makeup" data-name="کرم پودر استی لادر Estee Lauder Double Wear foundation" data-price="4990000" data-order="3">
+          <div class="product-image-wrap">
+            <span class="product-tag">انتخاب حرفه‌ای</span>
+            <button class="wish-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+            <img src="assets/product-3.webp" data-fallback="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=88" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.removeAttribute('data-fallback')}" alt="کرم‌پودر شیشه‌ای با پمپ طلایی" class="product-image" loading="lazy" decoding="async">
+            <span class="image-index">03 / BASE</span>
+          </div>
+          <div class="product-details">
+            <div class="product-brand">ESTÉE LAUDER</div>
+            <h3>کرم پودر Double Wear</h3>
+            <div class="product-rating"><span>★★★★★</span><small>۴.۸</small></div>
+            <div class="product-buy-row"><strong>۴,۹۹۰,۰۰۰ <small>تومان</small></strong><button class="add-button" data-id="3">افزودن به سبد <span>＋</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="makeup" data-name="پالت سایه چشم هدی بیوتی Huda Beauty Nude palette" data-price="2990000" data-order="4">
+          <div class="product-image-wrap">
+            <span class="product-tag">جدید</span>
+            <button class="wish-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+            <img src="assets/product-4.webp" data-fallback="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=88" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.removeAttribute('data-fallback')}" alt="پالت سایه چشم با طیف رنگ‌های رز و برنز" class="product-image" loading="lazy" decoding="async">
+            <span class="image-index">04 / PALETTE</span>
+          </div>
+          <div class="product-details">
+            <div class="product-brand">HUDA BEAUTY</div>
+            <h3>پالت سایه چشم Nude</h3>
+            <div class="product-rating"><span>★★★★★</span><small>۴.۹</small></div>
+            <div class="product-buy-row"><strong>۲,۹۹۰,۰۰۰ <small>تومان</small></strong><button class="add-button" data-id="4">افزودن به سبد <span>＋</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>محصولی با این مشخصات پیدا نشد.</p>
+      <div class="catalog-note">* تصاویر، نام‌ها و قیمت‌های این نسخه نمونهٔ نمایشی هستند و به کاتالوگ رسمی برندها متصل نیستند.</div>
+    </section>
+
+
+    <section class="beauty-lab" id="beautyLab">
+      <div class="beauty-lab-inner">
+        <div class="beauty-lab-visual reveal">
+          <div class="beauty-lab-orbit"></div>
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=88" alt="پرتره مدل برای تجربه رنگ آرایش" loading="lazy" decoding="async" id="beautyFace">
+          <div class="beauty-tint" id="beautyTint"></div>
+          <div class="beauty-lab-stamp"><span>AFIF</span><small>BEAUTY LAB · 01</small></div>
+        </div>
+        <div class="beauty-lab-copy reveal">
+          <span class="eyebrow"><i></i> FIND YOUR SIGNATURE SHADE</span>
+          <h2>با یک لمس،<br><em>تفاوت را ببین.</em></h2>
+          <p>رنگی را انتخاب کن و حال‌وهوای آرایشت را تغییر بده. این تجربه نمایشی، راهی لطیف برای کشف رنگی است که با سلیقه تو هماهنگ است.</p>
+          <div class="shade-picker" role="group" aria-label="انتخاب رنگ آرایش">
+            <button class="shade-dot selected" data-shade="#a64055" style="--shade:#a64055" aria-label="رز مخملی"></button>
+            <button class="shade-dot" data-shade="#7e263d" style="--shade:#7e263d" aria-label="زرشکی"></button>
+            <button class="shade-dot" data-shade="#c77778" style="--shade:#c77778" aria-label="هلویی"></button>
+            <button class="shade-dot" data-shade="#9b6481" style="--shade:#9b6481" aria-label="موو"></button>
+            <button class="shade-dot" data-shade="#b88b55" style="--shade:#b88b55" aria-label="برنزی"></button>
+          </div>
+          <span class="shade-caption" id="shadeCaption">رز مخملی · VELVET ROSE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band reveal">
+      <div class="quote-orbit" aria-hidden="true">✧</div>
+      <p>زیبایی چیزی نیست که پیدا کنی؛ چیزی‌ست که با آن، <em>خودت را بیان می‌کنی.</em></p>
+      <span class="quote-signature">AFIF BEAUTY HOUSE</span>
+    </section>
+
+    <section class="newsletter-section reveal" id="newsletter">
+      <div>
+        <span class="eyebrow"><i></i> STAY IN THE GLOW</span>
+        <h2>از دنیای زیبایی <em>جا نمان.</em></h2>
+        <p>برای باخبر شدن از انتخاب‌های تازه و پیشنهادهای عفیف، عضو خبرنامه شو.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label class="sr-only" for="newsletterEmail">ایمیل شما</label>
+        <input id="newsletterEmail" type="email" placeholder="آدرس ایمیل تو..." required>
+        <button type="submit">عضویت <span>←</span></button>
+        <small id="newsletterMessage">فقط خبرهای خوب؛ بدون پیام‌های اضافه.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="#top"><span class="brand-crown">♛</span><span class="brand-name">عفیف</span><span class="brand-caption">BEAUTY HOUSE</span></a>
+        <p>جایی برای کشف رنگ‌ها، رایحه‌ها و انتخاب‌هایی که حال تو را بهتر می‌کنند.</p>
+      </div>
+      <div class="footer-links"><strong>دسترسی سریع</strong><a href="#products">محصولات</a><a href="#story">دنیای عفیف</a><a href="#benefits">مزایای خرید</a></div>
+      <div class="footer-links"><strong>راهنمای خرید</strong><a href="#products">راهنمای انتخاب</a><a href="#benefits">پرسش‌های متداول</a><a href="mailto:hello@afif.example">ارتباط با ما</a></div>
+      <div class="footer-contact"><strong>همراهت هستیم</strong><p>شنبه تا پنجشنبه، ۹ تا ۱۸</p><a href="mailto:hello@afif.example">hello@afif.example</a><div class="social-links"><a href="#top" aria-label="اینستاگرام">ig</a><a href="#top" aria-label="پینترست">p</a><a href="#top" aria-label="تلگرام">tg</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© ۱۴۰۵ عفیف؛ تمامی حقوق محفوظ است.</span><span>با عشق برای لحظه‌های درخشان تو <b>✦</b></span></div>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow"><i></i> YOUR SELECTION</span><h2>سبد خرید <span id="drawerCount">(۰)</span></h2></div><button class="drawer-close" id="cartClose" aria-label="بستن سبد خرید">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>♡</span><strong>سبد خریدت هنوز خالیه</strong><p>از بین انتخاب‌های عفیف، چیزی برای خودت پیدا کن.</p><button class="button button-primary" id="continueShopping">مشاهده محصولات</button></div></div>
+    <div class="drawer-foot" id="drawerFoot" hidden>
+      <div class="cart-total"><span>جمع سبد خرید</span><strong id="cartTotal">۰ تومان</strong></div>
+      <button class="checkout-button" id="checkoutButton">ادامه فرایند خرید <span>←</span></button>
+      <small>این نسخه نمایشی است؛ پرداخت آنلاین فعال نیست.</small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" aria-label="بازگشت به بالای صفحه">↑</button>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.13.0/lottie.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
- const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>[...root.querySelectorAll(s)];
- const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const progress=$('#scrollProgress'), header=$('header');
- const updateScrollUI=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=`${max>0?(window.scrollY/max)*100:0}%`;header.classList.toggle('is-scrolled',window.scrollY>18)};
- updateScrollUI();window.addEventListener('scroll',updateScrollUI,{passive:true});window.addEventListener('resize',updateScrollUI,{passive:true});
- if(window.Lenis&&!reduceMotion){
-  try{
-   const lenis=new window.Lenis({autoRaf:false,anchors:true,smoothWheel:true,lerp:.09});
-   if(window.gsap&&window.ScrollTrigger){
-    lenis.on('scroll',window.ScrollTrigger.update);
-    window.gsap.ticker.add(time=>lenis.raf(time*1000));
-    window.gsap.ticker.lagSmoothing(0);
-   }else{
-    const lenisRaf=time=>{lenis.raf(time);requestAnimationFrame(lenisRaf)};
-    requestAnimationFrame(lenisRaf);
-   }
-   window.afifLenis=lenis;
-   document.documentElement.classList.add('afif-smooth-scroll');
-  }catch(error){console.info('Lenis could not initialize; native scrolling remains active.',error);}
+ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+ const prefersReduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const money=n=>new Intl.NumberFormat('fa-IR').format(n)+' تومان';
+ const persian=n=>new Intl.NumberFormat('fa-IR').format(n);
+ const toast=$('#toast');let toastTimer;
+ function showToast(message){if(!toast)return;toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2500)}
+
+ // Local image assets take priority; online fallback images are used because the upload did not include assets/.
+ $$('img[data-fallback]').forEach(img=>{img.addEventListener('error',()=>{if(img.dataset.fallback&&img.src!==img.dataset.fallback){img.src=img.dataset.fallback;img.removeAttribute('data-fallback')}},{once:true})});
+
+ const header=$('.site-header'),progress=$('#scrollProgress'),backTop=$('#backToTop');
+ const updateScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight;if(progress)progress.style.width=(max>0?scrollY/max*100:0)+'%';header?.classList.toggle('scrolled',scrollY>35);backTop?.classList.toggle('visible',scrollY>700)};
+ updateScroll();addEventListener('scroll',updateScroll,{passive:true});addEventListener('resize',updateScroll,{passive:true});
+
+ // Mobile navigation.
+ const menuToggle=$('#menuToggle'),mobileNav=$('#mobileNav');
+ menuToggle?.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';menuToggle.setAttribute('aria-expanded',String(open));mobileNav?.classList.toggle('open',open)});
+ $$('#mobileNav a').forEach(a=>a.addEventListener('click',()=>{mobileNav?.classList.remove('open');menuToggle?.setAttribute('aria-expanded','false')}));
+
+ // Product catalogue: category filters, live search and sorting.
+ const grid=$('#productGrid'),cards=grid?$$('.product-card',grid):[];let activeFilter='all';
+ function filterProducts(){const term=($('#headerSearch')?.value||'').trim().toLocaleLowerCase('fa');let visible=0;cards.forEach(card=>{const categoryMatch=activeFilter==='all'||card.dataset.category===activeFilter;const searchText=(card.dataset.name+' '+card.querySelector('h3')?.textContent+' '+card.querySelector('.product-brand')?.textContent).toLocaleLowerCase('fa');const searchMatch=!term||searchText.includes(term);const show=categoryMatch&&searchMatch;card.classList.toggle('is-filtered-out',!show);if(show)visible++});$('#emptyState')?.toggleAttribute('hidden',visible!==0);}
+ $$('.filter-chip').forEach(btn=>btn.addEventListener('click',()=>{$$('.filter-chip').forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeFilter=btn.dataset.filter||'all';filterProducts()}));
+ $('#headerSearch')?.addEventListener('input',filterProducts);
+ $('#sortProducts')?.addEventListener('change',e=>{const mode=e.target.value;const sorted=[...cards].sort((a,b)=>{if(mode==='low')return +a.dataset.price- +b.dataset.price;if(mode==='high')return +b.dataset.price- +a.dataset.price;if(mode==='name')return (a.dataset.name||'').localeCompare(b.dataset.name||'','fa');return +a.dataset.order- +b.dataset.order});sorted.forEach(card=>grid.appendChild(card));});
+
+ // Cart state is local to this browser; no live payment gateway is connected in this demo.
+ const products=cards.map(card=>({id:card.querySelector('.add-button')?.dataset.id,name:card.querySelector('h3')?.textContent||'',price:+card.dataset.price,image:card.querySelector('img')?.src||'',card}));
+ let cart=[];try{cart=JSON.parse(localStorage.getItem('afif-cart-v2')||'[]');if(!Array.isArray(cart))cart=[]}catch{cart=[]}
+ const drawer=$('#cartDrawer'),backdrop=$('#cartBackdrop'),count=$('#cartCount'),drawerCount=$('#drawerCount'),items=$('#cartItems'),foot=$('#drawerFoot'),total=$('#cartTotal');
+ function saveCart(){try{localStorage.setItem('afif-cart-v2',JSON.stringify(cart))}catch{}}
+ function renderCart(){const qty=cart.reduce((sum,item)=>sum+item.qty,0),sum=cart.reduce((s,item)=>s+item.price*item.qty,0);if(count)count.textContent=persian(qty);if(drawerCount)drawerCount.textContent='('+persian(qty)+')';if(total)total.textContent=money(sum);if(foot)foot.hidden=cart.length===0;if(!items)return;if(!cart.length){items.innerHTML='<div class="cart-empty"><span>♡</span><strong>سبد خریدت هنوز خالیه</strong><p>از بین انتخاب‌های عفیف، چیزی برای خودت پیدا کن.</p><button class="button button-primary" id="continueShopping">مشاهده محصولات</button></div>';$('#continueShopping')?.addEventListener('click',()=>{closeCart();$('#products')?.scrollIntoView({behavior:prefersReduced?'auto':'smooth'})});return;}items.innerHTML=cart.map(item=>`<div class="cart-row" data-id="${item.id}"><img src="${item.image}" alt=""><div><h4>${item.name}</h4><small>${money(item.price)}</small><div class="quantity-control"><button data-action="minus" aria-label="کاهش تعداد">−</button><span>${persian(item.qty)}</span><button data-action="plus" aria-label="افزایش تعداد">＋</button></div></div><button class="remove-item" data-action="remove" aria-label="حذف محصول">×</button></div>`).join('');}
+ function openCart(){drawer?.classList.add('open');backdrop?.classList.add('open');drawer?.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('#cartOpen')?.setAttribute('aria-expanded','true')}
+ function closeCart(){drawer?.classList.remove('open');backdrop?.classList.remove('open');drawer?.setAttribute('aria-hidden','true');document.body.style.overflow='';$('#cartOpen')?.setAttribute('aria-expanded','false')}
+ $('#cartOpen')?.addEventListener('click',openCart);$('#cartClose')?.addEventListener('click',closeCart);backdrop?.addEventListener('click',closeCart);document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
+ $$('.add-button').forEach(btn=>btn.addEventListener('click',()=>{const product=products.find(p=>p.id===btn.dataset.id);if(!product)return;const existing=cart.find(x=>x.id===product.id);if(existing)existing.qty++;else cart.push({id:product.id,name:product.name,price:product.price,image:product.image,qty:1});saveCart();renderCart();showToast('به انتخاب‌های عفیف اضافه شد');if(!prefersReduced&&window.gsap)gsap.fromTo(btn,{scale:.94},{scale:1,duration:.45,ease:'back.out(2)'});}));
+ items?.addEventListener('click',e=>{const button=e.target.closest('[data-action]');if(!button)return;const row=button.closest('.cart-row');const item=cart.find(x=>x.id===row?.dataset.id);if(!item)return;if(button.dataset.action==='plus')item.qty++;if(button.dataset.action==='minus')item.qty--;if(button.dataset.action==='remove'||item.qty<1)cart=cart.filter(x=>x.id!==item.id);saveCart();renderCart()});
+ $('#checkoutButton')?.addEventListener('click',()=>showToast('درگاه پرداخت هنوز به فروشگاه متصل نشده است.'));
+ renderCart();
+
+ // Wishlist toggle.
+ $$('.wish-button').forEach(btn=>btn.addEventListener('click',()=>{const liked=btn.classList.toggle('liked');btn.textContent=liked?'♥':'♡';btn.setAttribute('aria-pressed',String(liked));showToast(liked?'به علاقه‌مندی‌ها اضافه شد':'از علاقه‌مندی‌ها حذف شد');if(!prefersReduced&&window.gsap)gsap.fromTo(btn,{scale:.78},{scale:1,duration:.5,ease:'elastic.out(1,.45)'});}));
+
+ // Beauty Lab shade interaction.
+ const shadeNames=['رز مخملی · VELVET ROSE','زرشکی · DEEP BERRY','هلویی · SOFT PEACH','موو · MAUVE GLOW','برنزی · WARM BRONZE'];
+ $$('.shade-dot').forEach((btn,index)=>btn.addEventListener('click',()=>{$$('.shade-dot').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');$('#beautyTint')?.style.setProperty('--makeup',btn.dataset.shade);$('#shadeCaption').textContent=shadeNames[index]||'AFIF BEAUTY LAB';if(!prefersReduced&&window.gsap)gsap.fromTo('#beautyTint',{opacity:.12},{opacity:.43,duration:.5,yoyo:true,repeat:1,ease:'sine.inOut'});}));
+
+ // Newsletter demo response.
+ $('#newsletterForm')?.addEventListener('submit',e=>{e.preventDefault();const input=$('#newsletterEmail');if(!input?.checkValidity())return;$('#newsletterMessage').textContent='سپاس از همراهی تو؛ به‌زودی خبرهای عفیف را دریافت می‌کنی.';input.value='';showToast('عضویت نمایشی ثبت شد');});
+ $('#backToTop')?.addEventListener('click',()=>window.afifLenis?.scrollTo(0,{duration:1.2})||window.scrollTo({top:0,behavior:prefersReduced?'auto':'smooth'}));
+
+ // Lottie: a small original gold sparkle, no external JSON asset needed.
+ const lottieHost=$('#heroLottie');if(window.lottie&&lottieHost&&!prefersReduced){const data={v:'5.7.4',fr:30,ip:0,op:60,w:64,h:64,nm:'Afif Spark',ddd:0,assets:[],layers:[{ddd:0,ind:1,ty:4,nm:'Gold star',sr:1,ks:{o:{a:1,k:[{t:0,s:[25],e:[100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:30,s:[100],e:[25],o:{x:.33,y:0},i:{x:.67,y:1}},{t:60,s:[25]}]},r:{a:1,k:[{t:0,s:[0],e:[180],o:{x:.33,y:0},i:{x:.67,y:1}},{t:60,s:[180]}]},p:{a:0,k:[32,32,0]},a:{a:0,k:[0,0,0]},s:{a:1,k:[{t:0,s:[65,65,100],e:[100,100,100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:30,s:[100,100,100],e:[65,65,100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:60,s:[65,65,100]}]}},ao:0,shapes:[{ty:'gr',it:[{ty:'sr',sy:1,d:1,pt:{a:0,k:4},p:{a:0,k:[0,0]},r:{a:0,k:0},or:{a:0,k:23},os:{a:0,k:0},ir:{a:0,k:6},is:{a:0,k:0},ix:1,nm:'Star'},{ty:'fl',c:{a:0,k:[.82,.66,.42,1]},o:{a:0,k:100},r:1,ix:2,nm:'Gold'},{ty:'tr',p:{a:0,k:[0,0]},a:{a:0,k:[0,0]},s:{a:0,k:[100,100]},r:{a:0,k:0},o:{a:0,k:100},sk:{a:0,k:0},sa:{a:0,k:0},ix:3,nm:'Transform'}],nm:'Star',np:3,cix:2,bm:0,ix:1,hd:false}],ip:0,op:60,st:0,bm:0}],markers:[]};try{lottieHost.innerHTML='';const anim=lottie.loadAnimation({container:lottieHost,renderer:'svg',loop:true,autoplay:true,animationData:data});anim.addEventListener('data_failed',()=>lottieHost.textContent='✦')}catch{lottieHost.textContent='✦'}}
+
+ // Desktop magnetic cursor.
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!prefersReduced){const dot=$('#cursorDot'),ring=$('#cursorRing');let x=innerWidth/2,y=innerHeight/2,rx=x,ry=y;if(dot&&ring){dot.style.opacity=ring.style.opacity='1';addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;dot.style.left=x+'px';dot.style.top=y+'px'},{passive:true});const loop=()=>{rx+=(x-rx)*.16;ry+=(y-ry)*.16;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(loop)};loop();$$('a,button,input,select').forEach(el=>{el.addEventListener('pointerenter',()=>ring.classList.add('is-hover'));el.addEventListener('pointerleave',()=>ring.classList.remove('is-hover'))})}}
+
+ // Lenis + GSAP use one synchronized animation clock.
+ if(window.Lenis&&!prefersReduced){try{const lenis=new Lenis({autoRaf:false,anchors:true,smoothWheel:true,lerp:.085});window.afifLenis=lenis;if(window.gsap&&window.ScrollTrigger){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}else{const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}}catch(err){console.info('Lenis fallback to native scrolling',err)}}
+
+ // GSAP cinematic sequence and scroll choreography.
+ if(window.gsap&&window.ScrollTrigger&&!prefersReduced){gsap.registerPlugin(ScrollTrigger);gsap.config({nullTargetWarn:false});
+  const intro=gsap.timeline({defaults:{ease:'power3.out'}});
+  intro.fromTo('.visual-photo',{scale:1.14,filter:'brightness(.5)'},{scale:1,filter:'brightness(1)',duration:2.1})
+   .fromTo('.scene-copy-top > *',{y:35,autoAlpha:0},{y:0,autoAlpha:1,duration:1.05,stagger:.13},.25)
+   .fromTo('.scene-index,.scene-scroll',{autoAlpha:0,y:15},{autoAlpha:1,y:0,duration:.8,stagger:.12},1.05);
+  gsap.to('.visual-photo',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.visual-story',start:'top top',end:'bottom top',scrub:1}});
+  gsap.to('.visual-glow',{scale:1.35,opacity:.6,ease:'none',scrollTrigger:{trigger:'.visual-story',start:'top top',end:'bottom top',scrub:1.2}});
+  const heroSwap=gsap.timeline({scrollTrigger:{trigger:'.visual-story',start:'top top',end:'+=75%',scrub:1.1}});
+  heroSwap.to('.scene-copy-top',{y:-70,autoAlpha:0,duration:.45},0).to('.scene-copy-lower',{y:0,autoAlpha:1,duration:.55},.22).to('.scene-index span:first-child',{color:'#fff',duration:.2},.2).to('.scene-index span:last-of-type',{color:'#e8c99a',duration:.2},.3);
+  gsap.utils.toArray('.reveal').forEach(el=>gsap.fromTo(el,{y:35,autoAlpha:0},{y:0,autoAlpha:1,duration:1.05,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:el,start:'top 88%',once:true}}));
+  gsap.fromTo('.product-card',{y:40,rotateX:5,autoAlpha:0},{y:0,rotateX:0,autoAlpha:1,duration:1,stagger:.13,ease:'power3.out',scrollTrigger:{trigger:'.product-grid',start:'top 82%',once:true}});
+  gsap.fromTo('.benefit-item',{y:18,autoAlpha:0},{y:0,autoAlpha:1,duration:.75,stagger:.12,ease:'power2.out',scrollTrigger:{trigger:'.benefit-glass',start:'top 92%',once:true}});
+  gsap.to('.beauty-lab-visual img',{yPercent:-5,ease:'none',scrollTrigger:{trigger:'.beauty-lab',start:'top bottom',end:'bottom top',scrub:1}});
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches){$$('.product-card').forEach(card=>{const quick=gsap.quickTo(card,'rotateY',{duration:.45,ease:'power3.out'}),quickX=gsap.quickTo(card,'rotateX',{duration:.45,ease:'power3.out'});card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();quick(((e.clientX-r.left)/r.width-.5)*7);quickX(-((e.clientY-r.top)/r.height-.5)*6)});card.addEventListener('pointerleave',()=>{quick(0);quickX(0)})})}
+  ScrollTrigger.refresh();
  }
- const sparkle=$('#lottieSpark');
- if(window.lottie&&sparkle&&!reduceMotion){
-  const animationData={
-   v:'5.7.4',fr:30,ip:0,op:60,w:64,h:64,nm:'Afif Gold Spark',ddd:0,assets:[],layers:[{
-    ddd:0,ind:1,ty:4,nm:'Gold sparkle',sr:1,
-    ks:{
-     o:{a:1,k:[{t:0,s:[28],e:[100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:15,s:[100],e:[28],o:{x:.33,y:0},i:{x:.67,y:1}},{t:30,s:[28],e:[100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:45,s:[100],e:[28],o:{x:.33,y:0},i:{x:.67,y:1}},{t:60,s:[28]}]},
-     r:{a:1,k:[{t:0,s:[0],e:[180],o:{x:.33,y:0},i:{x:.67,y:1}},{t:60,s:[180]}]},
-     p:{a:0,k:[32,32,0]},a:{a:0,k:[0,0,0]},
-     s:{a:1,k:[{t:0,s:[68,68,100],e:[100,100,100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:30,s:[100,100,100],e:[68,68,100],o:{x:.33,y:0},i:{x:.67,y:1}},{t:60,s:[68,68,100]}]}
-    },
-    ao:0,
-    shapes:[{ty:'gr',it:[
-     {ty:'sr',sy:1,d:1,pt:{a:0,k:4},p:{a:0,k:[0,0]},r:{a:0,k:0},or:{a:0,k:24},os:{a:0,k:0},ir:{a:0,k:7},is:{a:0,k:0},ix:1,nm:'Four point star',hd:false},
-     {ty:'fl',c:{a:0,k:[.78,.61,.39,1]},o:{a:0,k:100},r:1,ix:2,nm:'Warm gold',hd:false},
-     {ty:'tr',p:{a:0,k:[0,0]},a:{a:0,k:[0,0]},s:{a:0,k:[100,100]},r:{a:0,k:0},o:{a:0,k:100},sk:{a:0,k:0},sa:{a:0,k:0},ix:3,nm:'Transform'}
-    ],nm:'Sparkle',np:3,cix:2,bm:0,ix:1,mn:'ADBE Vector Group',hd:false}],
-    ip:0,op:60,st:0,bm:0
-   }],markers:[]
-  };
-  try{
-   sparkle.textContent='';
-   const sparkAnimation=window.lottie.loadAnimation({container:sparkle,renderer:'svg',loop:true,autoplay:true,animationData});
-   sparkAnimation.addEventListener('data_failed',()=>{sparkle.textContent='✧'});
-  }catch(error){sparkle.textContent='✧';}
- }
- const menu=$('#mobileMenu');$('#menuOpen').addEventListener('click',()=>menu.classList.add('open'));$('#menuClose').addEventListener('click',()=>menu.classList.remove('open'));$$('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
- let count=0;$('.add-cart').forEach(b=>b.addEventListener('click',()=>{count++;const badge=$('#cartCount');badge.textContent=count;badge.classList.remove('pop');void badge.offsetWidth;badge.classList.add('pop');b.textContent='اضافه شد ✓';b.setAttribute('aria-live','polite');setTimeout(()=>{b.textContent='افزودن به سبد خرید +';b.removeAttribute('aria-live')},1300)}));
- $$('.filter').forEach(btn=>btn.addEventListener('click',()=>{$$('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');$$('.product').forEach(card=>{const show=btn.dataset.filter==='all'||card.dataset.category===btn.dataset.filter;card.style.display=show?'':'none'})}));
- $$('.shade').forEach(btn=>btn.addEventListener('click',()=>{$$('.shade').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');$('#makeupOverlay').style.setProperty('--makeup',btn.dataset.color);$('#makeupOverlay').style.opacity='.52';setTimeout(()=>$('#makeupOverlay').style.opacity='.34',450)}));
- $('.heart').forEach(b=>b.addEventListener('click',()=>{const liked=b.textContent==='♡';b.textContent=liked?'♥':'♡';b.classList.toggle('is-liked',liked);b.setAttribute('aria-pressed',String(liked));if(!liked)b.style.color=''}));
- $('#subscribe').addEventListener('submit',e=>{e.preventDefault();const button=$('button',e.currentTarget);button.textContent='سپاس از همراهی تو ✓';$('input',e.currentTarget).value=''});
- if(window.gsap&&window.ScrollTrigger&&!reduceMotion){
-  gsap.registerPlugin(ScrollTrigger);
-  ScrollTrigger.config({ignoreMobileResize:true});
-  gsap.utils.toArray('.reveal').forEach(el=>{
-    gsap.fromTo(el,{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:1.05,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
-  });
-  gsap.fromTo('.hero-copy > *',{y:28,autoAlpha:0},{y:0,autoAlpha:1,duration:1.05,stagger:.14,ease:'power3.out',delay:.12});
-  gsap.fromTo('.hero-photo',{scale:1.08,autoAlpha:0},{scale:1,autoAlpha:1,duration:1.55,ease:'power2.out',delay:.12});
-  gsap.to('.hero-photo',{y:36,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:.7}});
-  gsap.to('.hero-orbit',{scale:1.045,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
-  gsap.to('.floating-card.one',{y:-13,duration:2.5,repeat:-1,yoyo:true,ease:'sine.inOut'});
-  gsap.to('.floating-card.two',{y:11,duration:3.1,repeat:-1,yoyo:true,ease:'sine.inOut'});
-  gsap.fromTo('.story-image img',{scale:1.12},{scale:1,duration:1.5,ease:'power2.out',scrollTrigger:{trigger:'.story',start:'top 85%',once:true}});
-  gsap.fromTo('.try-frame',{y:24,autoAlpha:0,scale:.985},{y:0,autoAlpha:1,scale:1,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:'.tryon',start:'top 80%',once:true}});
-  gsap.fromTo('.benefit',{y:18,autoAlpha:0},{y:0,autoAlpha:1,duration:.75,stagger:.12,ease:'power2.out',scrollTrigger:{trigger:'.benefits',start:'top 88%',once:true}});
-  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
-    $('.btn').forEach(button=>{
-      button.addEventListener('pointermove',event=>{
-        const r=button.getBoundingClientRect(),dx=event.clientX-(r.left+r.width/2),dy=event.clientY-(r.top+r.height/2);
-        gsap.to(button,{x:dx*.075,y:dy*.11,duration:.28,ease:'power2.out',overwrite:true});
-      });
-      button.addEventListener('pointerleave',()=>gsap.to(button,{x:0,y:0,duration:.45,ease:'elastic.out(1,.55)',overwrite:true}));
-    });
-    const hero=$('.hero');
-    hero.addEventListener('pointermove',event=>{
-      const r=hero.getBoundingClientRect(),x=(event.clientX-r.left)/r.width-.5;
-      gsap.to('.hero-photo',{x:x*12,duration:.65,ease:'power2.out',overwrite:'auto'});
-    });
-    hero.addEventListener('pointerleave',()=>gsap.to('.hero-photo',{x:0,duration:.8,ease:'power2.out',overwrite:'auto'}));
-  }
-}
 });
 </script>
 <script type="module">
-(async()=>{
-  const canvas=document.querySelector('#three-bg');
-  if(!canvas)return;
-  const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduceMotion){canvas.style.display='none';return;}
-  let renderer=null,raf=0,running=!document.hidden,resizeObserver=null;
-  try{
-    const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js');
-    const scene=new THREE.Scene();
-    const camera=new THREE.PerspectiveCamera(54,1,.1,100);
-    camera.position.z=22;
-    renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:false,powerPreference:'low-power'});
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
-    const bounds=()=>{const r=canvas.parentElement.getBoundingClientRect();return {w:Math.max(1,r.width),h:Math.max(1,r.height)}};
-    const resize=()=>{const {w,h}=bounds();camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)};
-    resize();
-    const count=window.innerWidth<700?110:220;
-    const positions=new Float32Array(count*3);
-    for(let i=0;i<count;i++){
-      positions[i*3]=(Math.random()-.5)*34;
-      positions[i*3+1]=(Math.random()-.5)*20;
-      positions[i*3+2]=(Math.random()-.5)*9;
-    }
-    const geometry=new THREE.BufferGeometry();
-    geometry.setAttribute('position',new THREE.BufferAttribute(positions,3));
-    const material=new THREE.PointsMaterial({color:0xb99567,size:.075,transparent:true,opacity:.58,sizeAttenuation:true,depthWrite:false});
-    const dust=new THREE.Points(geometry,material);
-    scene.add(dust);
-    const pointer={x:0,y:0};
-    window.addEventListener('pointermove',e=>{pointer.x=(e.clientX/window.innerWidth-.5)*2;pointer.y=(e.clientY/window.innerHeight-.5)*2},{passive:true});
-    let tick=0;
-    const render=()=>{
-      if(!running)return;
-      tick+=.003;
-      dust.rotation.y=tick*.22+pointer.x*.025;
-      dust.rotation.x=Math.sin(tick)*.035+pointer.y*.018;
-      renderer.render(scene,camera);
-      raf=requestAnimationFrame(render);
-    };
-    const setRunning=()=>{running=!document.hidden;if(running){cancelAnimationFrame(raf);render()}else cancelAnimationFrame(raf)};
-    document.addEventListener('visibilitychange',setRunning);
-    window.addEventListener('resize',resize,{passive:true});
-    if('ResizeObserver' in window){resizeObserver=new ResizeObserver(resize);resizeObserver.observe(canvas.parentElement)}
-    canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();running=false;cancelAnimationFrame(raf);canvas.style.display='none';},{once:true});
-    window.addEventListener('pagehide',()=>{running=false;cancelAnimationFrame(raf);resizeObserver?.disconnect();geometry.dispose();material.dispose();renderer?.dispose()},{once:true});
-    if(running)render();
-  }catch(error){
-    canvas.style.display='none';
-    console.info('Afif decorative motion is unavailable; the page remains fully visible.',error);
-  }
-})();
+// Three.js ambient gold particles in the cinematic hero. Loaded only near the hero.
+(async()=>{const canvas=document.querySelector('#heroParticles');if(!canvas||matchMedia('(prefers-reduced-motion: reduce)').matches)return;try{const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js');const host=canvas.parentElement;const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(52,1,.1,100);camera.position.z=20;const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:false,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.35));const size=()=>{const r=host.getBoundingClientRect();camera.aspect=Math.max(1,r.width)/Math.max(1,r.height);camera.updateProjectionMatrix();renderer.setSize(Math.max(1,r.width),Math.max(1,r.height),false)};size();const n=innerWidth<700?95:210,pos=new Float32Array(n*3);for(let i=0;i<n;i++){pos[i*3]=(Math.random()-.5)*27;pos[i*3+1]=(Math.random()-.5)*15;pos[i*3+2]=(Math.random()-.5)*8}const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.BufferAttribute(pos,3));const material=new THREE.PointsMaterial({color:0xd9b77d,size:.065,transparent:true,opacity:.75,depthWrite:false});const points=new THREE.Points(geometry,material);scene.add(points);const pointer={x:0,y:0};addEventListener('pointermove',e=>{pointer.x=(e.clientX/innerWidth-.5)*2;pointer.y=(e.clientY/innerHeight-.5)*2},{passive:true});let active=!document.hidden,raf=0,t=0;const render=()=>{if(!active)return;t+=.003;points.rotation.y=t*.19+pointer.x*.025;points.rotation.x=Math.sin(t)*.05+pointer.y*.02;renderer.render(scene,camera);raf=requestAnimationFrame(render)};const visibility=()=>{active=!document.hidden;if(active){cancelAnimationFrame(raf);render()}else cancelAnimationFrame(raf)};document.addEventListener('visibilitychange',visibility);addEventListener('resize',size,{passive:true});if('ResizeObserver'in window){const ro=new ResizeObserver(size);ro.observe(host)}canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();active=false;cancelAnimationFrame(raf);canvas.style.display='none'},{once:true});addEventListener('pagehide',()=>{active=false;cancelAnimationFrame(raf);geometry.dispose();material.dispose();renderer.dispose()},{once:true});if(active)render()}catch(err){canvas.style.display='none';console.info('Three.js particles unavailable; static hero fallback active.',err)}})();
 </script>
 <script type="module">
-(async()=>{
- try{
-  const {animate,inView}=await import('https://cdn.jsdelivr.net/npm/motion@15.0.3/+esm');
-  window.afifMotion={animate,inView,version:'15.0.3'};
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  document.querySelectorAll('.shade').forEach(button=>{
-   button.addEventListener('click',()=>animate(button,{scale:[1,1.2,1]},{duration:.48,ease:[.22,1,.36,1]}));
-  });
-  document.querySelectorAll('.add-cart').forEach(button=>{
-   button.addEventListener('click',()=>animate(button,{scale:[1,.97,1]},{duration:.32,ease:'easeOut'}));
-  });
-  inView('.benefits',({target})=>{
-   target.querySelectorAll('.benefit .symbol').forEach((symbol,index)=>{
-    animate(symbol,{rotate:[-10,9,0],scale:[.86,1.12,1]},{duration:.72,delay:index*.08,ease:[.22,1,.36,1]});
-   });
-   return ()=>{};
-  });
- }catch(error){console.info('Motion enhancement unavailable; GSAP and native interactions remain active.',error);}
-})();
+// Motion adds lightweight interaction accents without requiring React.
+(async()=>{try{const {animate,inView}=await import('https://cdn.jsdelivr.net/npm/motion@15.0.3/+esm');window.afifMotion={animate,inView};if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;inView('.benefit-glass',({target})=>{target.querySelectorAll('.benefit-icon').forEach((el,i)=>animate(el,{scale:[.75,1.18,1],rotate:[-12,8,0]},{duration:.8,delay:i*.08,ease:[.22,1,.36,1]}));return()=>{}});document.querySelectorAll('.scene-button,.add-button,.filter-chip').forEach(el=>el.addEventListener('pointerenter',()=>animate(el,{y:-2},{duration:.2})));document.querySelectorAll('.shade-dot').forEach(el=>el.addEventListener('click',()=>animate(el,{scale:[1,1.25,1]},{duration:.4,ease:'easeOut'})))}catch(err){console.info('Motion micro-interactions unavailable; CSS and GSAP motion remain active.',err)}})();
 </script>
 <script type="module">
-(()=>{
- const section=document.querySelector('#spline-experience');
- if(!section)return;
- let started=false;
- const viewer=section.querySelector('spline-viewer');
- const load=async()=>{
-  if(started)return;
-  started=true;
-  try{
-   await import('https://cdn.jsdelivr.net/npm/@splinetool/viewer@2.0.259/build/spline-viewer.js');
-   section.classList.add('spline-ready');
-  }catch(error){
-   section.classList.add('spline-unavailable');
-   console.info('Spline viewer could not load; the styled fallback remains visible.',error);
-  }
- };
- if('IntersectionObserver' in window){
-  const observer=new IntersectionObserver(entries=>{
-   if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();load();}
-  },{rootMargin:'260px 0px'});
-  observer.observe(section);
- }else{load();}
- if(viewer)viewer.addEventListener('load',()=>section.classList.add('spline-loaded'),{once:true});
-})();
+// Spline is downloaded only when its visual section approaches the viewport.
+(()=>{const section=document.querySelector('#splineExperience');if(!section)return;let loaded=false;const mount=async()=>{if(loaded)return;loaded=true;try{await import('https://unpkg.com/@splinetool/viewer@2.0.75/build/spline-viewer.js');section.classList.add('spline-ready')}catch(err){section.classList.add('spline-fallback-only');console.info('Spline viewer unavailable; decorative fallback retained.',err)}};if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){io.disconnect();mount()}},{rootMargin:'240px 0px'});io.observe(section)}else mount();})();
 </script>
-</body></html>
+</body>
+</html>
