@@ -6,11 +6,13 @@
 <title>عفیف | زیبایی، با امضای تو</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="preconnect" href="https://unpkg.com">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.32/dist/lenis.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie.min.js"></script>
+<script defer src="https://unpkg.com/lenis@1.3.32/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js"}}</script>
 <style>
 :root{--ink:#34242b;--muted:#88777d;--rose:#f4dce4;--rose2:#f9edf1;--pink:#d98ca5;--gold:#bd9560;--gold2:#e8c99a;--cream:#fffaf7;--line:#eadde0;--serif:"DM Serif Display",Georgia,serif;--sans:"Vazirmatn",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E")}
@@ -38,6 +40,19 @@ header.is-scrolled{background:#fffaf7f7;box-shadow:0 12px 35px #49313a12}
 .heart.is-liked{color:#bd6d83;animation:heartPop .38s cubic-bezier(.2,.8,.2,1)}
 .lottie-spark{width:32px;height:32px;display:grid;place-items:center;font-size:23px}
 .lottie-spark svg{width:100%;height:100%;overflow:visible}
+html.afif-smooth-scroll{scroll-behavior:auto!important}
+.spline-experience{background:#33242b;color:#fff;padding:94px 0;position:relative;overflow:hidden}
+.spline-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:center}
+.spline-copy h2{font-size:clamp(34px,4.2vw,55px);font-weight:300;line-height:1.5;margin:18px 0}
+.spline-copy p{font-size:13px;line-height:2.4;color:#d4c3c9;max-width:430px}
+.spline-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;color:var(--gold2);font:10px var(--serif);letter-spacing:1.7px}
+.spline-stage{height:470px;min-height:340px;position:relative;overflow:hidden;border:1px solid #bd956055;background:radial-gradient(ellipse at 50% 45%,#76515c 0%,#3b2932 48%,#261b22 100%);box-shadow:0 25px 70px #120d122e}
+.spline-placeholder{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;color:#e8c99a;font-family:var(--serif);font-size:clamp(70px,12vw,150px);letter-spacing:10px;opacity:.34}
+.spline-placeholder i{position:absolute;top:17%;right:19%;font:normal 28px var(--sans);color:var(--gold2)}
+spline-viewer{position:absolute;inset:0;display:block;width:100%;height:100%;z-index:2}
+.spline-caption{position:absolute;z-index:3;bottom:15px;left:18px;color:#f5e8e9;font-size:9px;letter-spacing:1.5px;pointer-events:none;text-shadow:0 2px 8px #000}
+@media(max-width:900px){.spline-layout{grid-template-columns:1fr;gap:26px}.spline-copy p{max-width:650px}.spline-stage{height:420px}}
+@media(max-width:640px){.spline-experience{padding:70px 0}.spline-stage{height:340px;min-height:300px}.spline-meta{gap:12px;font-size:9px}}
 @keyframes cartPop{0%{transform:scale(1)}45%{transform:scale(1.55)}100%{transform:scale(1)}}
 @keyframes heartPop{0%{transform:scale(1)}45%{transform:scale(1.35)}100%{transform:scale(1)}}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
@@ -80,6 +95,21 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 <article class="product reveal" data-category="skin"><div class="product-media"><img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85" alt="کرم مرطوب کننده"><span class="tag">مراقبت روزانه</span><button class="quick add-cart">افزودن به سبد خرید +</button></div><div class="product-info"><small>SKINCARE / MOISTURIZER</small><h3>کرم آبرسان ابریشمی</h3><div class="price"><b>۷۸۰,۰۰۰ تومان</b><button class="heart" aria-label="افزودن به علاقه‌مندی">♡</button></div></div></article>
 </div></div></section>
 <section class="story" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1100&q=88" alt="پرتره زیبایی زن با نورپردازی لطیف"></div><div class="story-copy reveal"><div class="eyebrow">A LITTLE MORE ABOUT US</div><h2>زیبایی، از لحظه‌ای آغاز می‌شود که <span class="gold">خودت را انتخاب می‌کنی.</span></h2><p>عفیف با یک باور شکل گرفت: هر فرد شایسته تجربه‌ای دلنشین، مطمئن و الهام‌بخش از زیبایی است. ما به جزئیات اهمیت می‌دهیم؛ از انتخاب محصول تا لحظه‌ای که بسته‌ات را با لبخند باز می‌کنی.</p><a class="btn" href="#categories">بیشتر با عفیف آشنا شو <span class="arrow">←</span></a></div></section>
+<section class="spline-experience" id="spline-experience">
+ <div class="wrap spline-layout">
+  <div class="spline-copy">
+   <div class="eyebrow">INTERACTIVE 3D EXPERIENCE</div>
+   <h2>زیبایی را <span class="gold">سه‌بعدی</span> تجربه کن.</h2>
+   <p>در فضای تعاملی عفیف، جزئیات را از زاویه‌ای تازه کشف کن. این صحنه‌ی نمونه با Spline اجرا می‌شود و می‌تواند با مدل سه‌بعدی اختصاصی محصولات عفیف جایگزین شود.</p>
+   <div class="spline-meta"><span>LIVE 3D SCENE</span><span>MOVE · EXPLORE · INTERACT</span></div>
+  </div>
+  <div class="spline-stage">
+   <div class="spline-placeholder" aria-hidden="true"><span>AFIF</span><i>✦</i></div>
+   <spline-viewer id="afifSpline" url="https://prod.spline.design/iEAs8HJFu91daMOq/scene.splinecode" loading="lazy" events-target="global"></spline-viewer>
+   <div class="spline-caption">SPLINE 3D · INTERACTIVE SAMPLE SCENE</div>
+  </div>
+ </div>
+</section>
 <section class="section tryon" id="tryon"><div class="wrap try-grid"><div class="try-copy reveal"><div class="eyebrow">VIRTUAL BEAUTY MOMENT</div><h2>با یک لمس،<br><span class="gold">تفاوت را ببین.</span></h2><p>رنگی را انتخاب کن و حال‌وهوای آرایشت را تغییر بده. این تجربه نمایشی، شروعی برای انتخاب رنگ دلخواه توست.</p><div class="try-controls"><button class="shade selected" style="background:#b95c70" data-color="#b95c70" aria-label="رز کلاسیک"></button><button class="shade" style="background:#8c394c" data-color="#8c394c" aria-label="زرشکی"></button><button class="shade" style="background:#c88778" data-color="#c88778" aria-label="هلویی"></button><button class="shade" style="background:#a66b83" data-color="#a66b83" aria-label="موو"></button><button class="shade" style="background:#a34e52" data-color="#a34e52" aria-label="قرمز"></button></div><small style="font-size:10px;color:#907c82">برای مشاهده تغییر، یکی از رنگ‌ها را لمس کن.</small></div><div class="try-stage"><div class="try-frame"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=88" alt="چهره مدل برای تجربه رنگ آرایش"><div class="makeup-overlay" id="makeupOverlay"></div></div><div class="try-note">AFIF BEAUTY LAB · COLOR PLAY</div></div></div></section>
 <section class="section wrap" style="padding-top:75px;padding-bottom:75px"><div class="benefits"><div class="benefit"><div class="symbol">✧</div><b>انتخاب باکیفیت</b><small>توجه به اصالت و کیفیت محصولات</small></div><div class="benefit"><div class="symbol">♧</div><b>ارسال مطمئن</b><small>بسته‌بندی امن و رسیدگی دقیق</small></div><div class="benefit"><div class="symbol">♡</div><b>همراهی عفیف</b><small>پاسخ‌گویی و پشتیبانی مشتریان</small></div><div class="benefit"><div class="symbol">✦</div><b>تجربه‌ای دلنشین</b><small>از انتخاب تا دریافت سفارش</small></div></div></section>
 <section class="section wrap" style="padding-top:30px"><div class="section-head reveal"><div><div class="eyebrow">BEAUTY JOURNAL</div><h2>الهام‌هایی برای <span class="gold">زیباتر زیستن</span></h2></div><p>نگاهی تازه به آیین مراقبت، رنگ‌ها و ظرافت‌های کوچک زندگی.</p></div><div class="editorial"><a class="editorial-card reveal" href="#tryon"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1100&q=85" alt="آرایش طبیعی و لطیف"><div class="editorial-text"><small>THE BEAUTY NOTE · 01</small><h3>راز یک آرایش طبیعی و ماندگار</h3></div></a><a class="editorial-card reveal" href="#categories"><img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=85" alt="مراقبت و زیبایی"><div class="editorial-text"><small>THE BEAUTY NOTE · 02</small><h3>آیین کوچک مراقبت از خود</h3></div></a></div></section>
@@ -88,11 +118,26 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 <footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand">عفیف</div><p>زیبایی در جزئیات است. با عفیف، هر روز فرصتی تازه برای درخشش و مراقبت از خودت بساز.</p></div><div><h4>دسترسی سریع</h4><a href="#categories">دسته‌بندی محصولات</a><a href="#products">محصولات منتخب</a><a href="#story">درباره عفیف</a></div><div><h4>راهنمای مشتریان</h4><a href="#">راهنمای خرید</a><a href="#">رویه ارسال سفارش</a><a href="#">پرسش‌های متداول</a></div><div><h4>همراه عفیف</h4><a href="#">اینستاگرام</a><a href="#">تماس با ما</a><a href="mailto:hello@afifbeauty.com">hello@afifbeauty.com</a></div></div><div class="copyright"><span>© 2026 AFIF BEAUTY. ALL RIGHTS RESERVED.</span><span>ساخته‌شده با عشق به زیبایی و ظرافت</span></div></div></footer>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
- const $=(s,root=document)=>root.querySelector(s), $=(s,root=document)=>[...root.querySelectorAll(s)];
+ const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>[...root.querySelectorAll(s)];
  const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const progress=$('#scrollProgress'), header=$('header');
  const updateScrollUI=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=`${max>0?(window.scrollY/max)*100:0}%`;header.classList.toggle('is-scrolled',window.scrollY>18)};
  updateScrollUI();window.addEventListener('scroll',updateScrollUI,{passive:true});window.addEventListener('resize',updateScrollUI,{passive:true});
+ if(window.Lenis&&!reduceMotion){
+  try{
+   const lenis=new window.Lenis({autoRaf:false,anchors:true,smoothWheel:true,lerp:.09});
+   if(window.gsap&&window.ScrollTrigger){
+    lenis.on('scroll',window.ScrollTrigger.update);
+    window.gsap.ticker.add(time=>lenis.raf(time*1000));
+    window.gsap.ticker.lagSmoothing(0);
+   }else{
+    const lenisRaf=time=>{lenis.raf(time);requestAnimationFrame(lenisRaf)};
+    requestAnimationFrame(lenisRaf);
+   }
+   window.afifLenis=lenis;
+   document.documentElement.classList.add('afif-smooth-scroll');
+  }catch(error){console.info('Lenis could not initialize; native scrolling remains active.',error);}
+ }
  const sparkle=$('#lottieSpark');
  if(window.lottie&&sparkle&&!reduceMotion){
   const animationData={
@@ -166,7 +211,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(reduceMotion){canvas.style.display='none';return;}
   let renderer=null,raf=0,running=!document.hidden,resizeObserver=null;
   try{
-    const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
+    const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js');
     const scene=new THREE.Scene();
     const camera=new THREE.PerspectiveCamera(54,1,.1,100);
     camera.position.z=22;
@@ -209,6 +254,53 @@ document.addEventListener('DOMContentLoaded',()=>{
     canvas.style.display='none';
     console.info('Afif decorative motion is unavailable; the page remains fully visible.',error);
   }
+})();
+</script>
+<script type="module">
+(async()=>{
+ try{
+  const {animate,inView}=await import('https://cdn.jsdelivr.net/npm/motion@15.0.3/+esm');
+  window.afifMotion={animate,inView,version:'15.0.3'};
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  document.querySelectorAll('.shade').forEach(button=>{
+   button.addEventListener('click',()=>animate(button,{scale:[1,1.2,1]},{duration:.48,ease:[.22,1,.36,1]}));
+  });
+  document.querySelectorAll('.add-cart').forEach(button=>{
+   button.addEventListener('click',()=>animate(button,{scale:[1,.97,1]},{duration:.32,ease:'easeOut'}));
+  });
+  inView('.benefits',({target})=>{
+   target.querySelectorAll('.benefit .symbol').forEach((symbol,index)=>{
+    animate(symbol,{rotate:[-10,9,0],scale:[.86,1.12,1]},{duration:.72,delay:index*.08,ease:[.22,1,.36,1]});
+   });
+   return ()=>{};
+  });
+ }catch(error){console.info('Motion enhancement unavailable; GSAP and native interactions remain active.',error);}
+})();
+</script>
+<script type="module">
+(()=>{
+ const section=document.querySelector('#spline-experience');
+ if(!section)return;
+ let started=false;
+ const viewer=section.querySelector('spline-viewer');
+ const load=async()=>{
+  if(started)return;
+  started=true;
+  try{
+   await import('https://cdn.jsdelivr.net/npm/@splinetool/viewer@2.0.259/build/spline-viewer.js');
+   section.classList.add('spline-ready');
+  }catch(error){
+   section.classList.add('spline-unavailable');
+   console.info('Spline viewer could not load; the styled fallback remains visible.',error);
+  }
+ };
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();load();}
+  },{rootMargin:'260px 0px'});
+  observer.observe(section);
+ }else{load();}
+ if(viewer)viewer.addEventListener('load',()=>section.classList.add('spline-loaded'),{once:true});
 })();
 </script>
 </body></html>
