@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8edf1">
+  <title>عفیف | فروشگاه زیبایی</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+  <style>
+    :root { color-scheme: light; font-family: Tahoma, Arial, sans-serif; background: #fff8fa; color: #38252d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem; }
+    main { max-width: 720px; text-align: center; padding: 3rem 2rem; border: 1px solid #ead4dc; border-radius: 28px; background: #fff; box-shadow: 0 24px 80px #6d3d5012; }
+    h1 { margin: 0 0 1rem; color: #b58a54; font-size: clamp(2.5rem, 8vw, 4.5rem); letter-spacing: .08em; }
+    p { line-height: 2; color: #725d65; }
+    .status { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: 1.8rem; }
+    .status span { padding: .65rem 1rem; border-radius: 999px; background: #fbf0f4; color: #80536a; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>عفیف</h1>
+    <p>زیبایی، ظرافت و انتخابی درخشان.</p>
+    <p>زیرساخت انیمیشن و جلوه‌های بصری فروشگاه آماده‌سازی شده است.</p>
+    <div class="status">
+      <span>GSAP آماده</span>
+      <span>Lottie آماده</span>
+      <span>Three.js آماده</span>
+    </div>
+  </main>
+  <script type="module">
+    import * as THREE from "three";
+    window.AfifMotion = {
+      gsap: window.gsap,
+      lottie: window.lottie,
+      THREE
+    };
+    document.documentElement.dataset.motionReady = "true";
+  </script>
+</body>
+</html>
