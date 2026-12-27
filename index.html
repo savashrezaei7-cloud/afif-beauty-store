@@ -53,6 +53,13 @@
 @media(max-width:520px){.category-grid{grid-template-columns:1fr 1fr}.category-tile{height:235px}.category-label strong{font-size:17px}.category-label small{font-size:7px}.category-label i{font-size:9px}.category-tile:after{inset:8px}.product-grid{gap:10px}.product-image-wrap{height:245px}.product-details{padding:15px 12px 0}.product-details h3{font-size:11px}.product-buy-row{align-items:flex-start;flex-direction:column}.add-button{width:100%}.sort-control span{display:none}.editorial-image{height:390px}.spline-frame{height:320px}}
 @media(prefers-reduced-motion:reduce){.category-tile img,.category-tile:after,.editorial-image img{transition:none!important}}
 
+
+#beautyTryOnCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;border-radius:220px 220px 4px 4px}
+.tryon-activate{margin-top:24px;padding:13px 20px;border:1px solid #d5b77b;background:linear-gradient(110deg,#d9ba84,#a77e4c);color:#21161a;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:12px;transition:transform .3s,box-shadow .3s}
+.tryon-activate:hover{transform:translateY(-3px);box-shadow:0 12px 30px #c7a36a33}
+.tryon-activate:disabled{opacity:.6;cursor:wait;transform:none}
+.tryon-status{display:block;color:#a9949b;font-size:10px;line-height:2;margin-top:10px}
+
 </style>
 </head>
 <body>
@@ -194,7 +201,7 @@
         <div class="beauty-lab-visual reveal">
           <div class="beauty-lab-orbit"></div>
           <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=88" alt="پرتره مدل برای تجربه رنگ آرایش" loading="lazy" decoding="async" id="beautyFace">
-          <div class="beauty-tint" id="beautyTint"></div>
+          <div class="beauty-tint" id="beautyTint"></div><canvas id="beautyTryOnCanvas" aria-hidden="true"></canvas>
           <div class="beauty-lab-stamp"><span>AFIF</span><small>BEAUTY LAB · 01</small></div>
         </div>
         <div class="beauty-lab-copy reveal">
@@ -208,7 +215,7 @@
             <button class="shade-dot" data-shade="#9b6481" style="--shade:#9b6481" aria-label="موو"></button>
             <button class="shade-dot" data-shade="#b88b55" style="--shade:#b88b55" aria-label="برنزی"></button>
           </div>
-          <span class="shade-caption" id="shadeCaption">رز مخملی · VELVET ROSE</span>
+          <span class="shade-caption" id="shadeCaption">رز مخملی · VELVET ROSE</span><button class="tryon-activate" id="enableTryOn" type="button">فعال‌سازی تست رنگ روی چهره <span>✦</span></button><small class="tryon-status" id="tryOnStatus" role="status">برای نمایش رنگ روی لب‌ها، تست چهره را فعال کن.</small>
         </div>
       </div>
     </section>
@@ -313,7 +320,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 
  // Beauty Lab shade interaction.
  const shadeNames=['رز مخملی · VELVET ROSE','زرشکی · DEEP BERRY','هلویی · SOFT PEACH','موو · MAUVE GLOW','برنزی · WARM BRONZE'];
- $$('.shade-dot').forEach((btn,index)=>btn.addEventListener('click',()=>{$$('.shade-dot').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');$('#beautyTint')?.style.setProperty('--makeup',btn.dataset.shade);$('#shadeCaption').textContent=shadeNames[index]||'AFIF BEAUTY LAB';if(!prefersReduced&&window.gsap)gsap.fromTo('#beautyTint',{opacity:.12},{opacity:.43,duration:.5,yoyo:true,repeat:1,ease:'sine.inOut'});}));
+ $$('.shade-dot').forEach((btn,index)=>btn.addEventListener('click',()=>{$$('.shade-dot').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');$('#beautyTint')?.style.setProperty('--makeup',btn.dataset.shade);$('#shadeCaption').textContent=shadeNames[index]||'AFIF BEAUTY LAB';window.afifTryOn?.setShade(btn.dataset.shade);if(!prefersReduced&&window.gsap)gsap.fromTo('#beautyTint',{opacity:.12},{opacity:.43,duration:.5,yoyo:true,repeat:1,ease:'sine.inOut'});}));
 
  // Newsletter demo response.
  $('#newsletterForm')?.addEventListener('submit',e=>{e.preventDefault();const input=$('#newsletterEmail');if(!input?.checkValidity())return;$('#newsletterMessage').textContent='سپاس از همراهی تو؛ به‌زودی خبرهای عفیف را دریافت می‌کنی.';input.value='';showToast('عضویت نمایشی ثبت شد');});
@@ -379,5 +386,57 @@ const io=new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible&&
 // Spline is downloaded only when its visual section approaches the viewport.
 (()=>{const section=document.querySelector('#splineExperience');if(!section)return;let loaded=false;const viewer=section.querySelector('spline-viewer'),frame=section.querySelector('.spline-frame');const mount=async()=>{if(loaded)return;loaded=true;if(matchMedia('(prefers-reduced-motion: reduce)').matches){frame?.classList.add('spline-fallback-only');return}try{await import('https://unpkg.com/@splinetool/viewer@2.0.75/build/spline-viewer.js');viewer?.addEventListener('load',()=>frame?.classList.add('spline-loaded'),{once:true});setTimeout(()=>{if(!frame?.classList.contains('spline-loaded'))frame?.classList.add('spline-fallback-only')},12000);section.classList.add('spline-ready')}catch(err){frame?.classList.add('spline-fallback-only');console.info('Spline viewer unavailable; Three.js bottle remains visible.',err)}};if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){io.disconnect();mount()}},{rootMargin:'240px 0px'});io.observe(section)}else mount();})();
 </script>
+<script type="module">
+// On-demand photo-based lipstick try-on using MediaPipe Face Landmarker.
+// The model and WASM are downloaded only after the visitor presses the try-on button.
+(()=>{
+ const button=document.querySelector('#enableTryOn'),image=document.querySelector('#beautyFace'),canvas=document.querySelector('#beautyTryOnCanvas'),status=document.querySelector('#tryOnStatus');
+ if(!button||!image||!canvas)return;
+ let landmarker=null,landmarks=null,currentShade='#a64055',busy=false;
+ const outer=[61,146,91,181,84,17,314,405,321,375,291,308,324,318,402,317,14,87,178,88,95,78];
+ const inner=[78,191,80,81,82,13,312,311,310,415,308,14,87,178,88,95];
+ const draw=()=>{
+  if(!landmarks||!image.naturalWidth)return;
+  const box=image.parentElement.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);
+  const W=Math.max(1,box.width),H=Math.max(1,box.height);
+  canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
+  const ctx=canvas.getContext('2d');ctx.clearRect(0,0,canvas.width,canvas.height);
+  const scale=Math.max(W/image.naturalWidth,H/image.naturalHeight);
+  const ox=(W-image.naturalWidth*scale)/2,oy=(H-image.naturalHeight*scale)*.25;
+  const point=i=>{const p=landmarks[i];return [(p.x*image.naturalWidth*scale+ox)*dpr,(p.y*image.naturalHeight*scale+oy)*dpr]};
+  ctx.save();ctx.globalCompositeOperation='multiply';ctx.fillStyle=currentShade;ctx.globalAlpha=.43;ctx.shadowColor=currentShade;ctx.shadowBlur=5*dpr;
+  ctx.beginPath();outer.forEach((i,n)=>{const [x,y]=point(i);if(n)ctx.lineTo(x,y);else ctx.moveTo(x,y)});ctx.closePath();ctx.fill();
+  ctx.globalCompositeOperation='destination-out';ctx.globalAlpha=1;ctx.shadowBlur=0;ctx.beginPath();inner.forEach((i,n)=>{const [x,y]=point(i);if(n)ctx.lineTo(x,y);else ctx.moveTo(x,y)});ctx.closePath();ctx.fill();
+  ctx.restore();
+ };
+ const setShade=shade=>{currentShade=shade||currentShade;if(landmarks)draw()};
+ window.afifTryOn={setShade};
+ button.addEventListener('click',async()=>{
+  if(busy)return;
+  if(landmarks){status.textContent='تست رنگ روی چهره فعال است؛ رنگ دلخواهت را انتخاب کن.';return}
+  busy=true;button.disabled=true;button.innerHTML='در حال آماده‌سازی تست چهره…';
+  status.textContent='در حال بارگذاری مدل تشخیص چهره؛ این مرحله فقط بار اول انجام می‌شود.';
+  try{
+   if(!image.complete||!image.naturalWidth)await image.decode();
+   const vision=await import('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/+esm');
+   const files=await vision.FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/wasm');
+   const options={baseOptions:{modelAssetPath:'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task',delegate:'GPU'},runningMode:'IMAGE',numFaces:1};
+   try{landmarker=await vision.FaceLandmarker.createFromOptions(files,options)}
+   catch{options.baseOptions.delegate='CPU';landmarker=await vision.FaceLandmarker.createFromOptions(files,options)}
+   const result=landmarker.detect(image);
+   if(!result.faceLandmarks?.length)throw new Error('No face landmarks detected in the selected image.');
+   landmarks=result.faceLandmarks[0];draw();
+   status.textContent='تست رنگ روی لب‌ها فعال شد؛ حالا رنگ‌های مختلف را امتحان کن.';
+   button.textContent='تست رنگ روی چهره فعال است ✓';
+   const observer=new ResizeObserver(draw);observer.observe(image.parentElement);
+  }catch(error){
+   status.textContent='تست خودکار در این مرورگر در دسترس نبود؛ انتخاب رنگ نمایشی همچنان فعال است.';
+   button.textContent='تلاش دوباره برای تست چهره';
+   console.info('Afif face try-on could not initialize',error);
+  }finally{busy=false;button.disabled=false}
+ });
+})();
+</script>
+
 </body>
 </html>
